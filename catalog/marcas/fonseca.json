@@ -1,0 +1,41 @@
+{
+  "id": "fonseca",
+  "nombre": "Fonseca",
+  "fortaleza": 1,
+  "color": "#4F7F5A",
+  "descripcion": "Marca suave, reconocible por el papel de seda que envuelve tradicionalmente sus habanos.",
+  "habanos": [
+    {
+      "id": "fonseca-cosacos",
+      "nombre": "Cosacos",
+      "vitola": "cosacos",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 237
+    },
+    {
+      "id": "fonseca-delicias",
+      "nombre": "Delicias",
+      "vitola": "standard-mano",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 241
+    },
+    {
+      "id": "fonseca-fonseca-no-1",
+      "nombre": "Fonseca No.1",
+      "vitola": "cazadores",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 236
+    },
+    {
+      "id": "fonseca-kdt-cadetes",
+      "nombre": "KDT Cadetes",
+      "vitola": "kdt-cadetes",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 240
+    }
+  ]
+}

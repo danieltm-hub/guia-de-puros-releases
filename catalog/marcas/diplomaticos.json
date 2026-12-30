@@ -1,0 +1,89 @@
+{
+  "id": "diplomaticos",
+  "nombre": "Diplomáticos",
+  "fortaleza": 4,
+  "color": "#3E6A8F",
+  "descripcion": "Marca de producción reducida, conocida entre aficionados por sus ediciones regionales.",
+  "habanos": [
+    {
+      "id": "diplomaticos-cancilleres",
+      "nombre": "Cancilleres",
+      "vitola": "centro-fino",
+      "edicion": "limitada",
+      "fortaleza": 4,
+      "vitolario": 1818
+    },
+    {
+      "id": "diplomaticos-coleccion-privada-ii",
+      "nombre": "Colección Privada II",
+      "vitola": "edmundo",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1467
+    },
+    {
+      "id": "diplomaticos-diplomaticos-no-2",
+      "nombre": "Diplomáticos No.2",
+      "vitola": "piramides",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 314
+    },
+    {
+      "id": "diplomaticos-el-diputado",
+      "nombre": "El Diputado",
+      "vitola": "montesco",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1468
+    },
+    {
+      "id": "diplomaticos-el-emisario",
+      "nombre": "El Emisario",
+      "vitola": "gordito",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1469
+    },
+    {
+      "id": "diplomaticos-grandes",
+      "nombre": "Grandes",
+      "vitola": "laguito-especial",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1470
+    },
+    {
+      "id": "diplomaticos-leal",
+      "nombre": "Leal",
+      "vitola": "duke",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1471
+    },
+    {
+      "id": "diplomaticos-lideres",
+      "nombre": "Líderes",
+      "vitola": "sublimes",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1472
+    },
+    {
+      "id": "diplomaticos-protocolo",
+      "nombre": "Protocolo",
+      "vitola": "campanas",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1473
+    },
+    {
+      "id": "diplomaticos-reserva-exclusiva",
+      "nombre": "Reserva Exclusiva",
+      "vitola": "geniales",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1474
+    }
+  ]
+}

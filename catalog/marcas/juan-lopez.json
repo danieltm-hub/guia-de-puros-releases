@@ -1,0 +1,57 @@
+{
+  "id": "juan-lopez",
+  "nombre": "Juan López",
+  "fortaleza": 4,
+  "color": "#8C2F39",
+  "descripcion": "Marca pequeña creada en la década de 1870, con un vitolario corto y un sabor de medio a fuerte.",
+  "habanos": [
+    {
+      "id": "juan-lopez-adon",
+      "nombre": "Adon",
+      "vitola": "montesco",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1533
+    },
+    {
+      "id": "juan-lopez-dragones",
+      "nombre": "Dragones",
+      "vitola": "magicos-5",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1779
+    },
+    {
+      "id": "juan-lopez-gran-patagon",
+      "nombre": "Gran Patagón",
+      "vitola": "edmundo",
+      "edicion": "regional",
+      "fortaleza": 4,
+      "vitolario": 1535
+    },
+    {
+      "id": "juan-lopez-seleccion-especial",
+      "nombre": "Selección Especial",
+      "vitola": "fortunas",
+      "edicion": "casa_del_habano",
+      "fortaleza": 4,
+      "vitolario": 1729
+    },
+    {
+      "id": "juan-lopez-seleccion-no-1",
+      "nombre": "Selección No. 1",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 302
+    },
+    {
+      "id": "juan-lopez-seleccion-no-2",
+      "nombre": "Selección No. 2",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 301
+    }
+  ]
+}

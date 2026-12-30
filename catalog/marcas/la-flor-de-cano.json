@@ -1,0 +1,41 @@
+{
+  "id": "la-flor-de-cano",
+  "nombre": "La Flor de Cano",
+  "fortaleza": 3,
+  "color": "#B0413E",
+  "descripcion": "Marca de producción limitada y sabor medio, buscada sobre todo por sus ediciones especiales.",
+  "habanos": [
+    {
+      "id": "la-flor-de-cano-elegidos",
+      "nombre": "Elegidos",
+      "vitola": "lirios",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1742
+    },
+    {
+      "id": "la-flor-de-cano-magicos",
+      "nombre": "Mágicos",
+      "vitola": "magicos-5",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1793
+    },
+    {
+      "id": "la-flor-de-cano-petit-coronas",
+      "nombre": "Petit Coronas",
+      "vitola": "standard-mano",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 254
+    },
+    {
+      "id": "la-flor-de-cano-robustos",
+      "nombre": "Robustos",
+      "vitola": "robustos",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1780
+    }
+  ]
+}

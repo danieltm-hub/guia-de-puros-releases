@@ -1,0 +1,123 @@
+{
+  "id": "quai-d-orsay",
+  "nombre": "Quai d'Orsay",
+  "fortaleza": 1,
+  "anio": 1974,
+  "color": "#C9A227",
+  "descripcion": "Creada en 1974 para el mercado francés. Suave y elegante, hoy se distribuye en más países.",
+  "habanos": [
+    {
+      "id": "quai-d-orsay-52",
+      "nombre": "52",
+      "vitola": "lanzas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1752
+    },
+    {
+      "id": "quai-d-orsay-54",
+      "nombre": "54",
+      "vitola": "edmundo-grueso",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1751
+    },
+    {
+      "id": "quai-d-orsay-acuerdo",
+      "nombre": "Acuerdo",
+      "vitola": "petit-belicosos",
+      "edicion": "regional",
+      "fortaleza": 1,
+      "vitolario": 1623
+    },
+    {
+      "id": "quai-d-orsay-ambassadeur",
+      "nombre": "Ambassadeur",
+      "vitola": "half-corona",
+      "edicion": "regional",
+      "fortaleza": 1,
+      "vitolario": 1624
+    },
+    {
+      "id": "quai-d-orsay-baalbeck",
+      "nombre": "Baalbeck",
+      "vitola": "duke",
+      "edicion": "regional",
+      "fortaleza": 1,
+      "vitolario": 1625
+    },
+    {
+      "id": "quai-d-orsay-belicoso-royal",
+      "nombre": "Belicoso Royal",
+      "vitola": "petit-belicosos",
+      "edicion": "regional",
+      "fortaleza": 1,
+      "vitolario": 845,
+      "anio": 2013
+    },
+    {
+      "id": "quai-d-orsay-capitolio",
+      "nombre": "Capitolio",
+      "vitola": "sublimes",
+      "edicion": "regional",
+      "fortaleza": 1,
+      "vitolario": 1626
+    },
+    {
+      "id": "quai-d-orsay-clemenceau",
+      "nombre": "Clemenceau",
+      "vitola": "julieta-no2",
+      "edicion": "regional",
+      "fortaleza": 1,
+      "vitolario": 1627
+    },
+    {
+      "id": "quai-d-orsay-coronas-claro",
+      "nombre": "Coronas Claro",
+      "vitola": "coronas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 328
+    },
+    {
+      "id": "quai-d-orsay-especial-d-orsay",
+      "nombre": "Especial D'Orsay",
+      "vitola": "sobresalientes",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1804
+    },
+    {
+      "id": "quai-d-orsay-imperiales",
+      "nombre": "Imperiales",
+      "vitola": "julieta-no2",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 327
+    },
+    {
+      "id": "quai-d-orsay-no-50",
+      "nombre": "No.50",
+      "vitola": "d-no5",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1628
+    },
+    {
+      "id": "quai-d-orsay-selection-royale",
+      "nombre": "Sélection Royale",
+      "vitola": "109",
+      "edicion": "regional",
+      "fortaleza": 1,
+      "vitolario": 1634
+    },
+    {
+      "id": "quai-d-orsay-senadores",
+      "nombre": "Senadores",
+      "vitola": "hermosos-no2",
+      "edicion": "limitada",
+      "fortaleza": 1,
+      "vitolario": 1635
+    }
+  ]
+}

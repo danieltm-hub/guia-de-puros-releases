@@ -1,0 +1,41 @@
+{
+  "id": "saint-luis-rey",
+  "nombre": "Saint Luis Rey",
+  "fortaleza": 5,
+  "color": "#9E2B25",
+  "descripcion": "Marca de producción pequeña, fuerte y con mucho cuerpo.",
+  "habanos": [
+    {
+      "id": "saint-luis-rey-herfing",
+      "nombre": "Herfing",
+      "vitola": "duke",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1684
+    },
+    {
+      "id": "saint-luis-rey-la-cuna",
+      "nombre": "La Cuna",
+      "vitola": "dalias",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1685
+    },
+    {
+      "id": "saint-luis-rey-pura-vida",
+      "nombre": "Pura Vida",
+      "vitola": "magnum-54",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1792
+    },
+    {
+      "id": "saint-luis-rey-regios",
+      "nombre": "Regios",
+      "vitola": "hermosos-no4",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 266
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "el-rey-del-mundo",
+  "nombre": "El Rey del Mundo",
+  "fortaleza": 2,
+  "anio": 1882,
+  "color": "#9B1C2E",
+  "descripcion": "Marca histórica de sabor suave a medio, buena opción para empezar o para fumar de día.",
+  "habanos": [
+    {
+      "id": "el-rey-del-mundo-choix-supreme",
+      "nombre": "Choix Supreme",
+      "vitola": "hermosos-no4",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 258
+    },
+    {
+      "id": "el-rey-del-mundo-demi-tasse",
+      "nombre": "Demi Tasse",
+      "vitola": "entreactos",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 265
+    },
+    {
+      "id": "el-rey-del-mundo-grand-marshall",
+      "nombre": "Grand Marshall",
+      "vitola": "genios",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1475
+    },
+    {
+      "id": "el-rey-del-mundo-imperio",
+      "nombre": "Imperio",
+      "vitola": "rodolfo",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1476
+    },
+    {
+      "id": "el-rey-del-mundo-kon-tiki-1973",
+      "nombre": "Kon Tiki 1973",
+      "vitola": "109",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1477,
+      "anio": 2017
+    },
+    {
+      "id": "el-rey-del-mundo-l-epoque",
+      "nombre": "L'Epoque",
+      "vitola": "sublimes",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1478
+    },
+    {
+      "id": "el-rey-del-mundo-serie-b-no-2",
+      "nombre": "Série B No.2",
+      "vitola": "edmundo",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1479
+    },
+    {
+      "id": "el-rey-del-mundo-tainos",
+      "nombre": "Taínos",
+      "vitola": "julieta-no2",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 260
+    },
+    {
+      "id": "el-rey-del-mundo-templarios",
+      "nombre": "Templarios",
+      "vitola": "magnum-54",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1778
+    },
+    {
+      "id": "el-rey-del-mundo-w-i-h-20-years",
+      "nombre": "W.I.H. 20 Years",
+      "vitola": "geniales",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1482
+    }
+  ]
+}

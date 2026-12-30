@@ -1,0 +1,164 @@
+{
+  "id": "ramon-allones",
+  "nombre": "Ramón Allones",
+  "fortaleza": 5,
+  "anio": 1837,
+  "color": "#8B1E2D",
+  "descripcion": "Fundada en 1837 por el gallego Ramón Allones. Fuerte y con mucho sabor.",
+  "habanos": [
+    {
+      "id": "ramon-allones-40-carat",
+      "nombre": "40 CARAT",
+      "vitola": "109",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1643
+    },
+    {
+      "id": "ramon-allones-absolutos",
+      "nombre": "Absolutos",
+      "vitola": "nuevos",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 1805
+    },
+    {
+      "id": "ramon-allones-allones-no-2",
+      "nombre": "Allones No.2",
+      "vitola": "campanas",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 1645
+    },
+    {
+      "id": "ramon-allones-allones-no-3",
+      "nombre": "Allones No. 3",
+      "vitola": "noblezas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1753
+    },
+    {
+      "id": "ramon-allones-allones-specially-selected",
+      "nombre": "Allones Specially Selected",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 283
+    },
+    {
+      "id": "ramon-allones-allones-superiores",
+      "nombre": "Allones Superiores",
+      "vitola": "coronas-gordas",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 1647
+    },
+    {
+      "id": "ramon-allones-club-allones",
+      "nombre": "Club Allones",
+      "vitola": "club-allones",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 824,
+      "anio": 2015
+    },
+    {
+      "id": "ramon-allones-emperadores-extra",
+      "nombre": "Emperadores Extra",
+      "vitola": "109",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 1648
+    },
+    {
+      "id": "ramon-allones-gigantes",
+      "nombre": "Gigantes",
+      "vitola": "prominentes",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 284
+    },
+    {
+      "id": "ramon-allones-king-of-north",
+      "nombre": "King of North",
+      "vitola": "dobles",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1649
+    },
+    {
+      "id": "ramon-allones-noellas",
+      "nombre": "Noellas",
+      "vitola": "eminentes",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1650
+    },
+    {
+      "id": "ramon-allones-nuevo-mundo",
+      "nombre": "Nuevo Mundo",
+      "vitola": "geniales",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1651
+    },
+    {
+      "id": "ramon-allones-perfecto",
+      "nombre": "Perfecto",
+      "vitola": "tacos",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1652
+    },
+    {
+      "id": "ramon-allones-phoenicio-40",
+      "nombre": "Phoenicio 40",
+      "vitola": "sublimes",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1653
+    },
+    {
+      "id": "ramon-allones-private-stock-230",
+      "nombre": "Private Stock 230",
+      "vitola": "partagas-16",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1789
+    },
+    {
+      "id": "ramon-allones-short-perfectos",
+      "nombre": "Short Perfectos",
+      "vitola": "petit-piramides",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 837,
+      "anio": 2014
+    },
+    {
+      "id": "ramon-allones-silver-jubilee",
+      "nombre": "Silver Jubilee",
+      "vitola": "montesco",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1657
+    },
+    {
+      "id": "ramon-allones-small-club-coronas",
+      "nombre": "Small Club Coronas",
+      "vitola": "minutos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 285
+    },
+    {
+      "id": "ramon-allones-sr-henry",
+      "nombre": "Sr. Henry",
+      "vitola": "geniales",
+      "edicion": "regional",
+      "fortaleza": 5,
+      "vitolario": 1658
+    }
+  ]
+}

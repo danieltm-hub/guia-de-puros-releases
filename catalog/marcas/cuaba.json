@@ -1,0 +1,74 @@
+{
+  "id": "cuaba",
+  "nombre": "Cuaba",
+  "fortaleza": 4,
+  "anio": 1996,
+  "color": "#7A2E1F",
+  "descripcion": "Recupera desde 1996 el doble figurado, el formato en punta por ambos extremos que fue el más popular del siglo XIX.",
+  "habanos": [
+    {
+      "id": "cuaba-20-aniversario",
+      "nombre": "20 Aniversario",
+      "vitola": "joffres-grandes",
+      "edicion": "casa_del_habano",
+      "fortaleza": 4,
+      "vitolario": 1771
+    },
+    {
+      "id": "cuaba-apac",
+      "nombre": "Apac",
+      "vitola": "tacos",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1464
+    },
+    {
+      "id": "cuaba-britanicas-extra",
+      "nombre": "Británicas Extra",
+      "vitola": "britanicas-extras",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1741
+    },
+    {
+      "id": "cuaba-distinguidos",
+      "nombre": "Distinguidos",
+      "vitola": "romeo",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 339
+    },
+    {
+      "id": "cuaba-divinos",
+      "nombre": "Divinos",
+      "vitola": "petit-bouquet",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 332
+    },
+    {
+      "id": "cuaba-exclusivos",
+      "nombre": "Exclusivos",
+      "vitola": "exquisitos",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 337
+    },
+    {
+      "id": "cuaba-salomon",
+      "nombre": "Salomón",
+      "vitola": "salomon",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 338
+    },
+    {
+      "id": "cuaba-tradicionales",
+      "nombre": "Tradicionales",
+      "vitola": "favoritos",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 333
+    }
+  ]
+}

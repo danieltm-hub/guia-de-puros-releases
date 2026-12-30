@@ -1,0 +1,255 @@
+{
+  "id": "h-upmann",
+  "nombre": "H. Upmann",
+  "fortaleza": 2,
+  "anio": 1844,
+  "color": "#B3202A",
+  "descripcion": "Fundada en 1844 por el banquero alemán Herman Upmann. Sabor suave a medio, con la línea Magnum como referencia en cepos gruesos.",
+  "habanos": [
+    {
+      "id": "h-upmann-connossieur-a",
+      "nombre": "Connossieur A",
+      "vitola": "genios",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1483
+    },
+    {
+      "id": "h-upmann-connossieur-b",
+      "nombre": "Connossieur B",
+      "vitola": "geniales",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1484
+    },
+    {
+      "id": "h-upmann-connossieur-no-1",
+      "nombre": "Connossieur No.1",
+      "vitola": "hermosos-no4",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 177
+    },
+    {
+      "id": "h-upmann-connossieur-no-2",
+      "nombre": "Connossieur No.2",
+      "vitola": "bohemios",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 1743
+    },
+    {
+      "id": "h-upmann-coronas-junior",
+      "nombre": "Coronas Junior",
+      "vitola": "kdt-cadetes",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 186,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "h-upmann-coronas-major",
+      "nombre": "Coronas Major",
+      "vitola": "eminentes",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 190,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "h-upmann-coronas-minor",
+      "nombre": "Coronas Minor",
+      "vitola": "coronitas",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 184,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "h-upmann-epicures",
+      "nombre": "Epicures",
+      "vitola": "epicures",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 191
+    },
+    {
+      "id": "h-upmann-half-corona",
+      "nombre": "Half Corona",
+      "vitola": "half-corona",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 764
+    },
+    {
+      "id": "h-upmann-humidor-replica-antigua",
+      "nombre": "Humidor Réplica Antigua",
+      "vitola": "tacos-imp",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1768
+    },
+    {
+      "id": "h-upmann-magnum-46",
+      "nombre": "Magnum 46",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 181,
+      "linea": "Línea Magnum"
+    },
+    {
+      "id": "h-upmann-magnum-46-tubo",
+      "nombre": "Magnum 46 Tubo",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 558,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Magnum"
+    },
+    {
+      "id": "h-upmann-magnum-50",
+      "nombre": "Magnum 50",
+      "vitola": "magnum-50",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 559,
+      "linea": "Línea Magnum"
+    },
+    {
+      "id": "h-upmann-magnum-50-edicion-limitada",
+      "nombre": "Magnum 50 Edición Limitada",
+      "vitola": "magnum-50",
+      "edicion": "limitada",
+      "fortaleza": 2,
+      "vitolario": 645,
+      "anio": 2005
+    },
+    {
+      "id": "h-upmann-magnum-50-gran-reserva",
+      "nombre": "Magnum 50 Gran Reserva",
+      "vitola": "magnum-50",
+      "edicion": "gran_reserva",
+      "fortaleza": 2,
+      "vitolario": 1812
+    },
+    {
+      "id": "h-upmann-magnum-50-tubo",
+      "nombre": "Magnum 50 Tubo",
+      "vitola": "magnum-50",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 560,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Magnum"
+    },
+    {
+      "id": "h-upmann-magnum-54",
+      "nombre": "Magnum 54",
+      "vitola": "magnum-54",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 1726,
+      "linea": "Línea Magnum"
+    },
+    {
+      "id": "h-upmann-magnum-finite",
+      "nombre": "Magnum Finite",
+      "vitola": "singulares",
+      "edicion": "limitada",
+      "fortaleza": 2,
+      "vitolario": 1802
+    },
+    {
+      "id": "h-upmann-majestic",
+      "nombre": "Majestic",
+      "vitola": "cremas",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 185
+    },
+    {
+      "id": "h-upmann-noellas",
+      "nombre": "Noellas",
+      "vitola": "cosacos",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1495
+    },
+    {
+      "id": "h-upmann-petit-coronas",
+      "nombre": "Petit Coronas",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 182
+    },
+    {
+      "id": "h-upmann-propios",
+      "nombre": "Propios",
+      "vitola": "mareva-gruesa",
+      "edicion": "limitada",
+      "fortaleza": 2,
+      "vitolario": 1496
+    },
+    {
+      "id": "h-upmann-royal-robusto",
+      "nombre": "Royal Robusto",
+      "vitola": "edmundo",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1498
+    },
+    {
+      "id": "h-upmann-sir-winston",
+      "nombre": "Sir Winston",
+      "vitola": "julieta-no2",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 180
+    },
+    {
+      "id": "h-upmann-sir-winston-gran-reserva-2011-2017",
+      "nombre": "Sir Winston Gran Reserva 2011-2017",
+      "vitola": "julieta-no2",
+      "edicion": "gran_reserva",
+      "fortaleza": 2,
+      "vitolario": 1758
+    },
+    {
+      "id": "h-upmann-super-magnum",
+      "nombre": "Super Magnum",
+      "vitola": "radiantes",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1725
+    },
+    {
+      "id": "h-upmann-upmann-no-2",
+      "nombre": "Upmann No.2",
+      "vitola": "piramides",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 176
+    },
+    {
+      "id": "h-upmann-upmann-no-2-reserva-cosecha-2010",
+      "nombre": "Upmann No. 2 Reserva Cosecha (2010)",
+      "vitola": "piramides",
+      "edicion": "reserva",
+      "fortaleza": 2,
+      "vitolario": 848
+    }
+  ]
+}

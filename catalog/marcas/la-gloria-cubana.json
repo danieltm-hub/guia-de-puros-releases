@@ -1,0 +1,82 @@
+{
+  "id": "la-gloria-cubana",
+  "nombre": "La Gloria Cubana",
+  "fortaleza": 3,
+  "anio": 1885,
+  "color": "#C08A2E",
+  "descripcion": "Fundada en 1885, es una marca poco conocida de sabor medio y formatos elegantes.",
+  "habanos": [
+    {
+      "id": "la-gloria-cubana-alemarado",
+      "nombre": "Alemarado",
+      "vitola": "dobles",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1541
+    },
+    {
+      "id": "la-gloria-cubana-britanicas-extras",
+      "nombre": "Británicas extras",
+      "vitola": "britanicas-extras",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1781
+    },
+    {
+      "id": "la-gloria-cubana-d-no-5",
+      "nombre": "D No. 5",
+      "vitola": "d-no5",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1782
+    },
+    {
+      "id": "la-gloria-cubana-glorias",
+      "nombre": "Glorias",
+      "vitola": "flechas",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1764
+    },
+    {
+      "id": "la-gloria-cubana-medaille-d-or-especial",
+      "nombre": "Medaille D'Or Especial",
+      "vitola": "laguito-no2",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1545
+    },
+    {
+      "id": "la-gloria-cubana-medaille-d-or-no-4",
+      "nombre": "Médaille d'Or No. 4",
+      "vitola": "palmitas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 291
+    },
+    {
+      "id": "la-gloria-cubana-orgullosos",
+      "nombre": "Orgullosos",
+      "vitola": "109",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1783
+    },
+    {
+      "id": "la-gloria-cubana-sublimes",
+      "nombre": "Sublimes",
+      "vitola": "magnum-54",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1784
+    },
+    {
+      "id": "la-gloria-cubana-via-balcanica",
+      "nombre": "Via Balcanica",
+      "vitola": "magnum-50",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1548
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "punch",
+  "nombre": "Punch",
+  "fortaleza": 3,
+  "color": "#A32020",
+  "descripcion": "Marca histórica de sabor medio y equilibrado, muy ligada desde sus inicios al mercado británico.",
+  "habanos": [
+    {
+      "id": "punch-8-9-8",
+      "nombre": "8-9-8",
+      "vitola": "dalias",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1785
+    },
+    {
+      "id": "punch-coronations",
+      "nombre": "Coronations",
+      "vitola": "petit-coronas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 220,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "punch-double-coronas",
+      "nombre": "Double Coronas",
+      "vitola": "prominentes",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 209
+    },
+    {
+      "id": "punch-duke",
+      "nombre": "Duke",
+      "vitola": "duke",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1788
+    },
+    {
+      "id": "punch-mantua",
+      "nombre": "Mantua",
+      "vitola": "laguito-no2",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1786
+    },
+    {
+      "id": "punch-palmas-reales-cdh",
+      "nombre": "Palmas Reales CDH",
+      "vitola": "julieta-nro-1",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1766
+    },
+    {
+      "id": "punch-petit-coronations",
+      "nombre": "Petit Coronations",
+      "vitola": "coronitas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 223,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "punch-preferidos",
+      "nombre": "Preferidos",
+      "vitola": "montesco",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1787
+    },
+    {
+      "id": "punch-princesas",
+      "nombre": "Princesas",
+      "vitola": "edmundo",
+      "edicion": "limitada",
+      "fortaleza": 4,
+      "vitolario": 1819
+    },
+    {
+      "id": "punch-punch-48",
+      "nombre": "Punch 48",
+      "vitola": "hermoso-no-3",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1617
+    },
+    {
+      "id": "punch-punch-punch",
+      "nombre": "Punch Punch",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 214
+    },
+    {
+      "id": "punch-punch-punch-tubo",
+      "nombre": "Punch Punch Tubo",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 668,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "punch-short-de-punch",
+      "nombre": "Short de Punch",
+      "vitola": "paraisos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1750
+    },
+    {
+      "id": "punch-sir-david",
+      "nombre": "Sir David",
+      "vitola": "paco",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1620
+    },
+    {
+      "id": "punch-super-selection-no-1",
+      "nombre": "Super Selection No.1",
+      "vitola": "coronas-grandes",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1621
+    },
+    {
+      "id": "punch-triunfos",
+      "nombre": "Triunfos",
+      "vitola": "petit-coronas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1622
+    }
+  ]
+}

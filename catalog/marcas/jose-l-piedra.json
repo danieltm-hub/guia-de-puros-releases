@@ -1,0 +1,41 @@
+{
+  "id": "jose-l-piedra",
+  "nombre": "José L. Piedra",
+  "fortaleza": 4,
+  "color": "#6B4A2B",
+  "descripcion": "Se elabora con hojas de la región de Remedios, a mano y con tripa corta. Sabor de medio a fuerte y carácter rústico.",
+  "habanos": [
+    {
+      "id": "jose-l-piedra-brevas",
+      "nombre": "Brevas",
+      "vitola": "brevas-jlp",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 246
+    },
+    {
+      "id": "jose-l-piedra-conservas",
+      "nombre": "Conservas",
+      "vitola": "conservas-jlp",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 242
+    },
+    {
+      "id": "jose-l-piedra-petit-caballeros",
+      "nombre": "Petit Caballeros",
+      "vitola": "hermoso-corto",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1728
+    },
+    {
+      "id": "jose-l-piedra-petit-cazadores",
+      "nombre": "Petit Cazadores",
+      "vitola": "petit-cazadores",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 367
+    }
+  ]
+}

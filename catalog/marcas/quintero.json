@@ -1,0 +1,60 @@
+{
+  "id": "quintero",
+  "nombre": "Quintero",
+  "fortaleza": 3,
+  "color": "#9C3B2E",
+  "descripcion": "Marca nacida en Cienfuegos, de sabor medio y precio asequible, elaborada a mano con tripa corta.",
+  "habanos": [
+    {
+      "id": "quintero-brevas",
+      "nombre": "Brevas",
+      "vitola": "nacionales",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 135
+    },
+    {
+      "id": "quintero-favoritos",
+      "nombre": "Favoritos",
+      "vitola": "conchas-nro-2",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1639
+    },
+    {
+      "id": "quintero-londres-extra",
+      "nombre": "Londres Extra",
+      "vitola": "standard",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 139
+    },
+    {
+      "id": "quintero-panetelas",
+      "nombre": "Panetelas",
+      "vitola": "vegueritos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 138
+    },
+    {
+      "id": "quintero-petit-quintero",
+      "nombre": "Petit Quintero",
+      "vitola": "petit-cazadores",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 853
+    },
+    {
+      "id": "quintero-tubulares",
+      "nombre": "Tubulares",
+      "vitola": "brevas-jlp",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 854,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    }
+  ]
+}

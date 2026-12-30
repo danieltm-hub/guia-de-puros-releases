@@ -1,0 +1,1096 @@
+{
+  "vitolas": [
+    {
+      "id": "109",
+      "forma": "parejo",
+      "nombre": "109",
+      "cepo": 50,
+      "largo": 184
+    },
+    {
+      "id": "aromosos",
+      "forma": "parejo",
+      "nombre": "Aromosos",
+      "cepo": 56,
+      "largo": 140
+    },
+    {
+      "id": "belvederes",
+      "forma": "parejo",
+      "nombre": "Belvederes",
+      "cepo": 39,
+      "largo": 125
+    },
+    {
+      "id": "bohemios",
+      "forma": "parejo",
+      "nombre": "Bohemios",
+      "cepo": 51,
+      "largo": 134
+    },
+    {
+      "id": "bondadosos",
+      "forma": "parejo",
+      "nombre": "Bondadosos",
+      "cepo": 46,
+      "largo": 154
+    },
+    {
+      "id": "brevas-jlp",
+      "forma": "parejo",
+      "nombre": "Brevas JLP",
+      "cepo": 42,
+      "largo": 133
+    },
+    {
+      "id": "britanicas-extras",
+      "forma": "doble_figurado",
+      "nombre": "Británicas extras",
+      "cepo": 48,
+      "largo": 137
+    },
+    {
+      "id": "campanas",
+      "forma": "figurado",
+      "nombre": "Campanas",
+      "cepo": 52,
+      "largo": 140
+    },
+    {
+      "id": "canonazo",
+      "forma": "parejo",
+      "nombre": "Cañonazo",
+      "cepo": 52,
+      "largo": 150
+    },
+    {
+      "id": "canonazo-esp",
+      "forma": "parejo",
+      "nombre": "Cañonazo Especial",
+      "cepo": 52,
+      "largo": 166
+    },
+    {
+      "id": "canonazo-no2",
+      "forma": "parejo",
+      "nombre": "Cañonazo No. 2",
+      "cepo": 52,
+      "largo": 190
+    },
+    {
+      "id": "caprichos",
+      "forma": "parejo",
+      "nombre": "Caprichos",
+      "cepo": 47,
+      "largo": 95
+    },
+    {
+      "id": "capuleto",
+      "forma": "parejo",
+      "nombre": "Capuleto",
+      "cepo": 52,
+      "largo": 162
+    },
+    {
+      "id": "cazadores",
+      "forma": "parejo",
+      "nombre": "Cazadores",
+      "cepo": 43,
+      "largo": 162
+    },
+    {
+      "id": "cazadores-especiales",
+      "forma": "parejo",
+      "nombre": "Cazadores especiales",
+      "cepo": 47,
+      "largo": 162
+    },
+    {
+      "id": "centro-fino",
+      "forma": "parejo",
+      "nombre": "Centro fino",
+      "cepo": 50,
+      "largo": 130
+    },
+    {
+      "id": "centro-gordo",
+      "forma": "parejo",
+      "nombre": "Centro Gordo",
+      "cepo": 54,
+      "largo": 100
+    },
+    {
+      "id": "cervantes",
+      "forma": "parejo",
+      "nombre": "Cervantes",
+      "cepo": 42,
+      "largo": 165
+    },
+    {
+      "id": "club-allones",
+      "forma": "parejo",
+      "nombre": "Club Allones",
+      "cepo": 47,
+      "largo": 135
+    },
+    {
+      "id": "coloniales",
+      "forma": "parejo",
+      "nombre": "Coloniales",
+      "cepo": 44,
+      "largo": 132
+    },
+    {
+      "id": "conchas-nro-2",
+      "forma": "parejo",
+      "nombre": "Conchas Nro 2",
+      "cepo": 50,
+      "largo": 115
+    },
+    {
+      "id": "conservas-jlp",
+      "forma": "parejo",
+      "nombre": "Conservas JLP",
+      "cepo": 44,
+      "largo": 140
+    },
+    {
+      "id": "coronas",
+      "forma": "parejo",
+      "nombre": "Coronas",
+      "cepo": 42,
+      "largo": 142
+    },
+    {
+      "id": "coronas-gordas",
+      "forma": "parejo",
+      "nombre": "Coronas Gordas",
+      "cepo": 46,
+      "largo": 143
+    },
+    {
+      "id": "coronas-grandes",
+      "forma": "parejo",
+      "nombre": "Coronas Grandes",
+      "cepo": 42,
+      "largo": 155
+    },
+    {
+      "id": "coronitas",
+      "forma": "parejo",
+      "nombre": "Coronitas",
+      "cepo": 40,
+      "largo": 117
+    },
+    {
+      "id": "cosacos",
+      "forma": "parejo",
+      "nombre": "Cosacos",
+      "cepo": 42,
+      "largo": 135
+    },
+    {
+      "id": "cremas",
+      "forma": "parejo",
+      "nombre": "Cremas",
+      "cepo": 40,
+      "largo": 140
+    },
+    {
+      "id": "culebras",
+      "forma": "parejo",
+      "nombre": "Culebras",
+      "cepo": 39,
+      "largo": 146
+    },
+    {
+      "id": "d-no-6",
+      "forma": "parejo",
+      "nombre": "D No. 6",
+      "cepo": 50,
+      "largo": 90
+    },
+    {
+      "id": "d-no5",
+      "forma": "parejo",
+      "nombre": "D No. 5",
+      "cepo": 50,
+      "largo": 110
+    },
+    {
+      "id": "dalias",
+      "forma": "parejo",
+      "nombre": "Dalias",
+      "cepo": 43,
+      "largo": 170
+    },
+    {
+      "id": "damas",
+      "forma": "parejo",
+      "nombre": "Damas",
+      "cepo": 52,
+      "largo": 145
+    },
+    {
+      "id": "deleites",
+      "forma": "parejo",
+      "nombre": "Deleites",
+      "cepo": 56,
+      "largo": 132
+    },
+    {
+      "id": "deliciosos",
+      "forma": "parejo",
+      "nombre": "Deliciosos",
+      "cepo": 33,
+      "largo": 159
+    },
+    {
+      "id": "delirios",
+      "forma": "parejo",
+      "nombre": "Delirios",
+      "cepo": 45,
+      "largo": 167
+    },
+    {
+      "id": "digno",
+      "forma": "parejo",
+      "nombre": "Digno",
+      "cepo": 50,
+      "largo": 135
+    },
+    {
+      "id": "dinoras",
+      "forma": "parejo",
+      "nombre": "Dinoras",
+      "cepo": 53,
+      "largo": 145
+    },
+    {
+      "id": "discretos",
+      "forma": "parejo",
+      "nombre": "Discretos",
+      "cepo": 52,
+      "largo": 130
+    },
+    {
+      "id": "dobles",
+      "forma": "parejo",
+      "nombre": "Dobles",
+      "cepo": 50,
+      "largo": 155
+    },
+    {
+      "id": "duke",
+      "forma": "parejo",
+      "nombre": "Duke",
+      "cepo": 54,
+      "largo": 140
+    },
+    {
+      "id": "duke-nro1",
+      "forma": "parejo",
+      "nombre": "Duke No. 1",
+      "cepo": 54,
+      "largo": 170
+    },
+    {
+      "id": "duke-nro3",
+      "forma": "parejo",
+      "nombre": "Duke No. 3",
+      "cepo": 54,
+      "largo": 125
+    },
+    {
+      "id": "edmundo",
+      "forma": "parejo",
+      "nombre": "Edmundo",
+      "cepo": 52,
+      "largo": 135
+    },
+    {
+      "id": "edmundo-grueso",
+      "forma": "parejo",
+      "nombre": "Edmundo grueso",
+      "cepo": 54,
+      "largo": 135
+    },
+    {
+      "id": "eminentes",
+      "forma": "parejo",
+      "nombre": "Eminentes",
+      "cepo": 42,
+      "largo": 132
+    },
+    {
+      "id": "encantos",
+      "forma": "parejo",
+      "nombre": "Encantos",
+      "cepo": 54,
+      "largo": 146
+    },
+    {
+      "id": "entreactos",
+      "forma": "parejo",
+      "nombre": "Entreactos",
+      "cepo": 30,
+      "largo": 100
+    },
+    {
+      "id": "epicures",
+      "forma": "parejo",
+      "nombre": "Epicures",
+      "cepo": 35,
+      "largo": 110
+    },
+    {
+      "id": "exquisitos",
+      "forma": "doble_figurado",
+      "nombre": "Exquisitos",
+      "cepo": 46,
+      "largo": 145
+    },
+    {
+      "id": "favoritos",
+      "forma": "doble_figurado",
+      "nombre": "Favoritos",
+      "cepo": 42,
+      "largo": 120
+    },
+    {
+      "id": "flautas",
+      "forma": "parejo",
+      "nombre": "Flautas",
+      "cepo": 54,
+      "largo": 175
+    },
+    {
+      "id": "flechas",
+      "forma": "parejo",
+      "nombre": "Flechas",
+      "cepo": 49,
+      "largo": 156
+    },
+    {
+      "id": "fortunas",
+      "forma": "parejo",
+      "nombre": "Fortunas",
+      "cepo": 52,
+      "largo": 170
+    },
+    {
+      "id": "forum",
+      "forma": "figurado",
+      "nombre": "Fórum",
+      "cepo": 46,
+      "largo": 135
+    },
+    {
+      "id": "fragancias",
+      "forma": "parejo",
+      "nombre": "Fragancias",
+      "cepo": 52,
+      "largo": 160
+    },
+    {
+      "id": "galanes",
+      "forma": "parejo",
+      "nombre": "Galanes",
+      "cepo": 52,
+      "largo": 120
+    },
+    {
+      "id": "geniales",
+      "forma": "parejo",
+      "nombre": "Geniales",
+      "cepo": 54,
+      "largo": 150
+    },
+    {
+      "id": "genios",
+      "forma": "parejo",
+      "nombre": "Genios",
+      "cepo": 52,
+      "largo": 140
+    },
+    {
+      "id": "genios-5",
+      "forma": "parejo",
+      "nombre": "Genios 5",
+      "cepo": 52,
+      "largo": 140
+    },
+    {
+      "id": "gordito",
+      "forma": "parejo",
+      "nombre": "Gordito",
+      "cepo": 50,
+      "largo": 141
+    },
+    {
+      "id": "gran-corona",
+      "forma": "parejo",
+      "nombre": "Gran Corona",
+      "cepo": 47,
+      "largo": 235
+    },
+    {
+      "id": "gran-piramides",
+      "forma": "figurado",
+      "nombre": "Gran Pirámides",
+      "cepo": 57,
+      "largo": 160
+    },
+    {
+      "id": "gustosos",
+      "forma": "parejo",
+      "nombre": "Gustosos",
+      "cepo": 52,
+      "largo": 168
+    },
+    {
+      "id": "half-corona",
+      "forma": "parejo",
+      "nombre": "Half Corona",
+      "cepo": 44,
+      "largo": 90
+    },
+    {
+      "id": "hermoso-corto",
+      "forma": "parejo",
+      "nombre": "Hermoso corto",
+      "cepo": 48,
+      "largo": 120
+    },
+    {
+      "id": "hermoso-no-3",
+      "forma": "parejo",
+      "nombre": "Hermosos No. 3",
+      "cepo": 48,
+      "largo": 140
+    },
+    {
+      "id": "hermosos-no2",
+      "forma": "parejo",
+      "nombre": "Hermosos No. 2",
+      "cepo": 48,
+      "largo": 157
+    },
+    {
+      "id": "hermosos-no4",
+      "forma": "parejo",
+      "nombre": "Hermosos No. 4",
+      "cepo": 48,
+      "largo": 127
+    },
+    {
+      "id": "hidalgos",
+      "forma": "parejo",
+      "nombre": "Hidalgos",
+      "cepo": 57,
+      "largo": 125
+    },
+    {
+      "id": "ilustres",
+      "forma": "parejo",
+      "nombre": "Ilustres",
+      "cepo": 46,
+      "largo": 162
+    },
+    {
+      "id": "joffres-grandes",
+      "forma": "doble_figurado",
+      "nombre": "Joffres Grandes",
+      "cepo": 56,
+      "largo": 170
+    },
+    {
+      "id": "julieta-no-3",
+      "forma": "parejo",
+      "nombre": "Julieta No.3",
+      "cepo": 47,
+      "largo": 170
+    },
+    {
+      "id": "julieta-no2",
+      "forma": "parejo",
+      "nombre": "Julieta No. 2",
+      "cepo": 47,
+      "largo": 178
+    },
+    {
+      "id": "julieta-no6",
+      "forma": "parejo",
+      "nombre": "Julieta No. 6",
+      "cepo": 33,
+      "largo": 120
+    },
+    {
+      "id": "julieta-nro-1",
+      "forma": "parejo",
+      "nombre": "Julieta Nro 1",
+      "cepo": 50,
+      "largo": 181
+    },
+    {
+      "id": "kdt-cadetes",
+      "forma": "parejo",
+      "nombre": "Cadetes",
+      "cepo": 36,
+      "largo": 115
+    },
+    {
+      "id": "laguito-especial",
+      "forma": "parejo",
+      "nombre": "Laguito Especial",
+      "cepo": 40,
+      "largo": 192
+    },
+    {
+      "id": "laguito-no-7",
+      "forma": "parejo",
+      "nombre": "Laguito No.7",
+      "cepo": 58,
+      "largo": 178
+    },
+    {
+      "id": "laguito-no1",
+      "forma": "parejo",
+      "nombre": "Laguito No. 1",
+      "cepo": 38,
+      "largo": 192
+    },
+    {
+      "id": "laguito-no2",
+      "forma": "parejo",
+      "nombre": "Laguito No. 2",
+      "cepo": 38,
+      "largo": 152
+    },
+    {
+      "id": "laguito-no3",
+      "forma": "parejo",
+      "nombre": "Laguito No. 3",
+      "cepo": 26,
+      "largo": 115
+    },
+    {
+      "id": "laguito-no4",
+      "forma": "parejo",
+      "nombre": "Laguito No. 4",
+      "cepo": 52,
+      "largo": 119
+    },
+    {
+      "id": "laguito-no5",
+      "forma": "parejo",
+      "nombre": "Laguito No. 5",
+      "cepo": 54,
+      "largo": 144
+    },
+    {
+      "id": "laguito-no6",
+      "forma": "parejo",
+      "nombre": "Laguito No. 6",
+      "cepo": 56,
+      "largo": 166
+    },
+    {
+      "id": "lanzas",
+      "forma": "parejo",
+      "nombre": "Lanzas",
+      "cepo": 52,
+      "largo": 156
+    },
+    {
+      "id": "lirios",
+      "forma": "parejo",
+      "nombre": "Lirios",
+      "cepo": 50,
+      "largo": 127
+    },
+    {
+      "id": "lusitanias",
+      "forma": "parejo",
+      "nombre": "Lusitanias",
+      "cepo": 50,
+      "largo": 184
+    },
+    {
+      "id": "magicos-5",
+      "forma": "parejo",
+      "nombre": "Mágicos 5",
+      "cepo": 52,
+      "largo": 115
+    },
+    {
+      "id": "magnum-50",
+      "forma": "parejo",
+      "nombre": "Mágnum 50",
+      "cepo": 50,
+      "largo": 160
+    },
+    {
+      "id": "magnum-54",
+      "forma": "parejo",
+      "nombre": "Magnum 54",
+      "cepo": 54,
+      "largo": 120
+    },
+    {
+      "id": "mananitas",
+      "forma": "figurado",
+      "nombre": "Mañanitas",
+      "cepo": 46,
+      "largo": 100
+    },
+    {
+      "id": "maravillas",
+      "forma": "parejo",
+      "nombre": "Maravillas",
+      "cepo": 55,
+      "largo": 230
+    },
+    {
+      "id": "maravillas-no-5",
+      "forma": "parejo",
+      "nombre": "Maravillas No.5",
+      "cepo": 55,
+      "largo": 175
+    },
+    {
+      "id": "maravillas-nro-2",
+      "forma": "parejo",
+      "nombre": "Maravillas Nro 2",
+      "cepo": 55,
+      "largo": 165
+    },
+    {
+      "id": "maravillas-nro-4",
+      "forma": "parejo",
+      "nombre": "Maravillas Nro 4",
+      "cepo": 55,
+      "largo": 145
+    },
+    {
+      "id": "mareva-gruesa",
+      "forma": "parejo",
+      "nombre": "Mareva Gruesa",
+      "cepo": 46,
+      "largo": 120
+    },
+    {
+      "id": "marevas",
+      "forma": "parejo",
+      "nombre": "Marevas",
+      "cepo": 42,
+      "largo": 129
+    },
+    {
+      "id": "marinas",
+      "forma": "parejo",
+      "nombre": "Marinas",
+      "cepo": 50,
+      "largo": 115
+    },
+    {
+      "id": "minutos",
+      "forma": "parejo",
+      "nombre": "Minutos",
+      "cepo": 42,
+      "largo": 110
+    },
+    {
+      "id": "modernas",
+      "forma": "parejo",
+      "nombre": "Modernas",
+      "cepo": 56,
+      "largo": 175
+    },
+    {
+      "id": "montesco",
+      "forma": "parejo",
+      "nombre": "Montesco",
+      "cepo": 55,
+      "largo": 130
+    },
+    {
+      "id": "nacionales",
+      "forma": "parejo",
+      "nombre": "Nacionales",
+      "cepo": 40,
+      "largo": 140
+    },
+    {
+      "id": "noblezas",
+      "forma": "parejo",
+      "nombre": "Noblezas",
+      "cepo": 52,
+      "largo": 138
+    },
+    {
+      "id": "nuevos",
+      "forma": "parejo",
+      "nombre": "Nuevos",
+      "cepo": 49,
+      "largo": 156
+    },
+    {
+      "id": "oreilly",
+      "forma": "parejo",
+      "nombre": "O' Reilly",
+      "cepo": 56,
+      "largo": 160
+    },
+    {
+      "id": "originales",
+      "forma": "parejo",
+      "nombre": "Originales",
+      "cepo": 54,
+      "largo": 125
+    },
+    {
+      "id": "paco",
+      "forma": "parejo",
+      "nombre": "Paco",
+      "cepo": 49,
+      "largo": 180
+    },
+    {
+      "id": "palmitas",
+      "forma": "parejo",
+      "nombre": "Palmitas",
+      "cepo": 32,
+      "largo": 152
+    },
+    {
+      "id": "paraisos",
+      "forma": "parejo",
+      "nombre": "Paraísos",
+      "cepo": 50,
+      "largo": 120
+    },
+    {
+      "id": "partagas-16",
+      "forma": "parejo",
+      "nombre": "Partagás 16",
+      "cepo": 50,
+      "largo": 170
+    },
+    {
+      "id": "partagas-170",
+      "forma": "parejo",
+      "nombre": "Partagás 170",
+      "cepo": 55,
+      "largo": 170
+    },
+    {
+      "id": "perlas",
+      "forma": "parejo",
+      "nombre": "Perlas",
+      "cepo": 40,
+      "largo": 102
+    },
+    {
+      "id": "petit-belicosos",
+      "forma": "figurado",
+      "nombre": "Petit Belicosos",
+      "cepo": 52,
+      "largo": 125
+    },
+    {
+      "id": "petit-bouquet",
+      "forma": "doble_figurado",
+      "nombre": "Petit Bouquet",
+      "cepo": 43,
+      "largo": 101
+    },
+    {
+      "id": "petit-cazadores",
+      "forma": "parejo",
+      "nombre": "Petit Cazadores",
+      "cepo": 43,
+      "largo": 105
+    },
+    {
+      "id": "petit-cetros",
+      "forma": "parejo",
+      "nombre": "Petit Cetros",
+      "cepo": 40,
+      "largo": 129
+    },
+    {
+      "id": "petit-coronas",
+      "forma": "parejo",
+      "nombre": "Petit Coronas",
+      "cepo": 42,
+      "largo": 129
+    },
+    {
+      "id": "petit-edmundo",
+      "forma": "parejo",
+      "nombre": "Petit Edmundo",
+      "cepo": 52,
+      "largo": 110
+    },
+    {
+      "id": "petit-no-2",
+      "forma": "figurado",
+      "nombre": "Petit No. 2",
+      "cepo": 52,
+      "largo": 120
+    },
+    {
+      "id": "petit-piramides",
+      "forma": "figurado",
+      "nombre": "Petit Pirámides",
+      "cepo": 50,
+      "largo": 127
+    },
+    {
+      "id": "petit-robustos",
+      "forma": "parejo",
+      "nombre": "Petit Robustos",
+      "cepo": 50,
+      "largo": 102
+    },
+    {
+      "id": "piramide-extra",
+      "forma": "figurado",
+      "nombre": "Pirámide Extra",
+      "cepo": 54,
+      "largo": 160
+    },
+    {
+      "id": "piramides",
+      "forma": "figurado",
+      "nombre": "Pirámides",
+      "cepo": 52,
+      "largo": 156
+    },
+    {
+      "id": "placeras",
+      "forma": "parejo",
+      "nombre": "Placeras",
+      "cepo": 34,
+      "largo": 125
+    },
+    {
+      "id": "placeres",
+      "forma": "parejo",
+      "nombre": "Placeres",
+      "cepo": 34,
+      "largo": 125
+    },
+    {
+      "id": "prominente-corto",
+      "forma": "parejo",
+      "nombre": "Prominente corto",
+      "cepo": 49,
+      "largo": 130
+    },
+    {
+      "id": "prominentes",
+      "forma": "parejo",
+      "nombre": "Prominentes",
+      "cepo": 49,
+      "largo": 194
+    },
+    {
+      "id": "radiantes",
+      "forma": "parejo",
+      "nombre": "Radiantes",
+      "cepo": 56,
+      "largo": 180
+    },
+    {
+      "id": "reyes",
+      "forma": "parejo",
+      "nombre": "Reyes",
+      "cepo": 40,
+      "largo": 110
+    },
+    {
+      "id": "robustos",
+      "forma": "parejo",
+      "nombre": "Robustos",
+      "cepo": 50,
+      "largo": 124
+    },
+    {
+      "id": "robustos2",
+      "forma": "parejo",
+      "nombre": "Robustos No.2",
+      "cepo": 50,
+      "largo": 156
+    },
+    {
+      "id": "rodolfo",
+      "forma": "figurado",
+      "nombre": "Rodolfo",
+      "cepo": 54,
+      "largo": 180
+    },
+    {
+      "id": "romeo",
+      "forma": "doble_figurado",
+      "nombre": "Romeo",
+      "cepo": 52,
+      "largo": 162
+    },
+    {
+      "id": "salomon",
+      "forma": "doble_figurado",
+      "nombre": "Salomón",
+      "cepo": 57,
+      "largo": 184
+    },
+    {
+      "id": "secretos",
+      "forma": "parejo",
+      "nombre": "Secretos 5",
+      "cepo": 40,
+      "largo": 110
+    },
+    {
+      "id": "seoane",
+      "forma": "parejo",
+      "nombre": "Seoane",
+      "cepo": 33,
+      "largo": 126
+    },
+    {
+      "id": "singulares",
+      "forma": "parejo",
+      "nombre": "Singulares",
+      "cepo": 53,
+      "largo": 130
+    },
+    {
+      "id": "sobresalientes",
+      "forma": "parejo",
+      "nombre": "Sobresalientes",
+      "cepo": 53,
+      "largo": 153
+    },
+    {
+      "id": "sobresalientes-nro-2",
+      "forma": "parejo",
+      "nombre": "Sobresalientes Nro 2",
+      "cepo": 53,
+      "largo": 185
+    },
+    {
+      "id": "sports",
+      "forma": "parejo",
+      "nombre": "Sports",
+      "cepo": 35,
+      "largo": 117
+    },
+    {
+      "id": "standard",
+      "forma": "parejo",
+      "nombre": "Standard",
+      "cepo": 40,
+      "largo": 123
+    },
+    {
+      "id": "standard-mano",
+      "forma": "parejo",
+      "nombre": "Standard Mano",
+      "cepo": 40,
+      "largo": 123
+    },
+    {
+      "id": "sublime-nro-1",
+      "forma": "parejo",
+      "nombre": "Sublime Nro 1",
+      "cepo": 54,
+      "largo": 154
+    },
+    {
+      "id": "sublimes",
+      "forma": "parejo",
+      "nombre": "Sublimes",
+      "cepo": 54,
+      "largo": 164
+    },
+    {
+      "id": "tacos",
+      "forma": "doble_figurado",
+      "nombre": "Tacos",
+      "cepo": 47,
+      "largo": 158
+    },
+    {
+      "id": "tacos-imp",
+      "forma": "parejo",
+      "nombre": "Tacos Imperiales",
+      "cepo": 49,
+      "largo": 168
+    },
+    {
+      "id": "topes",
+      "forma": "parejo",
+      "nombre": "Topes",
+      "cepo": 56,
+      "largo": 125
+    },
+    {
+      "id": "torres",
+      "forma": "parejo",
+      "nombre": "Torres",
+      "cepo": 54,
+      "largo": 110
+    },
+    {
+      "id": "trabucos",
+      "forma": "parejo",
+      "nombre": "Trabucos",
+      "cepo": 38,
+      "largo": 110
+    },
+    {
+      "id": "triangulares",
+      "forma": "figurado",
+      "nombre": "Triangulares",
+      "cepo": 56,
+      "largo": 135
+    },
+    {
+      "id": "vegueritos",
+      "forma": "parejo",
+      "nombre": "Vegueritos",
+      "cepo": 37,
+      "largo": 127
+    },
+    {
+      "id": "vegueritos-mano",
+      "forma": "parejo",
+      "nombre": "Vegueritos Mano",
+      "cepo": 37,
+      "largo": 127
+    },
+    {
+      "id": "venerables",
+      "forma": "parejo",
+      "nombre": "Venerables",
+      "cepo": 53,
+      "largo": 128
+    },
+    {
+      "id": "veronas",
+      "forma": "parejo",
+      "nombre": "Veronas",
+      "cepo": 55,
+      "largo": 148
+    },
+    {
+      "id": "victoria",
+      "forma": "figurado",
+      "nombre": "Victoria",
+      "cepo": 57,
+      "largo": 150
+    }
+  ]
+}

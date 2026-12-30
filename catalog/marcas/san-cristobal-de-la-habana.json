@@ -1,0 +1,122 @@
+{
+  "id": "san-cristobal-de-la-habana",
+  "nombre": "San Cristóbal de La Habana",
+  "fortaleza": 2,
+  "anio": 1999,
+  "color": "#2F5D8A",
+  "descripcion": "Lanzada en 1999 en homenaje al nombre original de la ciudad de La Habana.",
+  "habanos": [
+    {
+      "id": "san-cristobal-de-la-habana-20-aniversario",
+      "nombre": "20 Aniversario",
+      "vitola": "capuleto",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1687
+    },
+    {
+      "id": "san-cristobal-de-la-habana-25-aniversario",
+      "nombre": "25 aniversario",
+      "vitola": "sublimes",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 1809
+    },
+    {
+      "id": "san-cristobal-de-la-habana-bastiones",
+      "nombre": "Bastiones",
+      "vitola": "petit-edmundo",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1688
+    },
+    {
+      "id": "san-cristobal-de-la-habana-el-principe",
+      "nombre": "El Príncipe",
+      "vitola": "minutos",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 346
+    },
+    {
+      "id": "san-cristobal-de-la-habana-harimau-malaya",
+      "nombre": "Harimau Malaya",
+      "vitola": "montesco",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1689
+    },
+    {
+      "id": "san-cristobal-de-la-habana-jarra-torreon-sch",
+      "nombre": "Jarra Torreón SCH",
+      "vitola": "geniales",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1690
+    },
+    {
+      "id": "san-cristobal-de-la-habana-la-cabana",
+      "nombre": "La Cabaña",
+      "vitola": "dobles",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1691
+    },
+    {
+      "id": "san-cristobal-de-la-habana-la-fuerza",
+      "nombre": "La Fuerza",
+      "vitola": "gordito",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 344
+    },
+    {
+      "id": "san-cristobal-de-la-habana-la-punta",
+      "nombre": "La Punta",
+      "vitola": "campanas",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 343
+    },
+    {
+      "id": "san-cristobal-de-la-habana-magnifico",
+      "nombre": "Magnífico",
+      "vitola": "sublimes",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1692
+    },
+    {
+      "id": "san-cristobal-de-la-habana-obispo",
+      "nombre": "Obispo",
+      "vitola": "robustos",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1693
+    },
+    {
+      "id": "san-cristobal-de-la-habana-prado",
+      "nombre": "Prado",
+      "vitola": "petit-piramides",
+      "edicion": "casa_del_habano",
+      "fortaleza": 2,
+      "vitolario": 1694
+    },
+    {
+      "id": "san-cristobal-de-la-habana-reinas",
+      "nombre": "Reinas",
+      "vitola": "maravillas-no-5",
+      "edicion": "regular",
+      "fortaleza": 2,
+      "vitolario": 1810
+    },
+    {
+      "id": "san-cristobal-de-la-habana-saudade",
+      "nombre": "Saudade",
+      "vitola": "edmundo",
+      "edicion": "regional",
+      "fortaleza": 2,
+      "vitolario": 1696
+    }
+  ]
+}

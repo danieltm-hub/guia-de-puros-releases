@@ -1,0 +1,50 @@
+{
+  "id": "vegueros",
+  "nombre": "Vegueros",
+  "fortaleza": 5,
+  "anio": 1996,
+  "color": "#4C7A3B",
+  "descripcion": "Marca de Pinar del Río presentada en 1996, en homenaje a los agricultores del tabaco.",
+  "habanos": [
+    {
+      "id": "vegueros-centrofinos",
+      "nombre": "Centrofinos",
+      "vitola": "centro-fino",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1738
+    },
+    {
+      "id": "vegueros-centrogordos",
+      "nombre": "CentroGordos",
+      "vitola": "centro-gordo",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1800
+    },
+    {
+      "id": "vegueros-entretiempos",
+      "nombre": "Entretiempos",
+      "vitola": "petit-edmundo",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 821
+    },
+    {
+      "id": "vegueros-mananitas",
+      "nombre": "Mañanitas",
+      "vitola": "mananitas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 823
+    },
+    {
+      "id": "vegueros-tapados",
+      "nombre": "Tapados",
+      "vitola": "mareva-gruesa",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 822
+    }
+  ]
+}

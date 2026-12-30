@@ -1,0 +1,321 @@
+{
+  "id": "partagas",
+  "nombre": "Partagás",
+  "fortaleza": 5,
+  "anio": 1845,
+  "color": "#B01E28",
+  "descripcion": "Fundada en 1845 por Jaime Partagás. Sabor intenso, terroso y con cuerpo; la Serie D es su línea más conocida.",
+  "habanos": [
+    {
+      "id": "partagas-8-9-8",
+      "nombre": "8-9-8",
+      "vitola": "dalias",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 67
+    },
+    {
+      "id": "partagas-aliados",
+      "nombre": "Aliados",
+      "vitola": "delirios",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 1763
+    },
+    {
+      "id": "partagas-aristocrats",
+      "nombre": "Aristocrats",
+      "vitola": "petit-cetros",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 82
+    },
+    {
+      "id": "partagas-capitols",
+      "nombre": "Capitols",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1581
+    },
+    {
+      "id": "partagas-cedros",
+      "nombre": "Cedros",
+      "vitola": "digno",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 1814
+    },
+    {
+      "id": "partagas-coleccion-serie-e-no-1",
+      "nombre": "Colección Serie E No. 1",
+      "vitola": "duke-nro1",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 1767
+    },
+    {
+      "id": "partagas-coronas-junior",
+      "nombre": "Coronas Junior",
+      "vitola": "coronitas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 95,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "partagas-coronas-senior",
+      "nombre": "Coronas Senior",
+      "vitola": "eminentes",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 87,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "partagas-culebras",
+      "nombre": "Culebras",
+      "vitola": "culebras",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 366
+    },
+    {
+      "id": "partagas-habaneros",
+      "nombre": "Habaneros",
+      "vitola": "belvederes",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 91
+    },
+    {
+      "id": "partagas-legados",
+      "nombre": "Legados",
+      "vitola": "hermosos-no2",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 1582
+    },
+    {
+      "id": "partagas-lusitanias",
+      "nombre": "Lusitanias",
+      "vitola": "prominentes",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 62
+    },
+    {
+      "id": "partagas-maestro",
+      "nombre": "Maestro",
+      "vitola": "deleites",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1799,
+      "linea": "Línea Maestra"
+    },
+    {
+      "id": "partagas-mille-fleurs",
+      "nombre": "Mille Fleurs",
+      "vitola": "petit-coronas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 73
+    },
+    {
+      "id": "partagas-origen",
+      "nombre": "Origen",
+      "vitola": "bondadosos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1797,
+      "linea": "Línea Maestra"
+    },
+    {
+      "id": "partagas-partagas-170-aniversario",
+      "nombre": "Partagás 170 Aniversario",
+      "vitola": "partagas-170",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 1770
+    },
+    {
+      "id": "partagas-partagas-de-luxe",
+      "nombre": "Partagás de Luxe",
+      "vitola": "cremas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 76,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "partagas-petit-coronas-especiales",
+      "nombre": "Petit Coronas Especiales",
+      "vitola": "eminentes",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 88
+    },
+    {
+      "id": "partagas-presidentes",
+      "nombre": "Presidentes",
+      "vitola": "tacos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 66
+    },
+    {
+      "id": "partagas-rito",
+      "nombre": "Rito",
+      "vitola": "gustosos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1798,
+      "linea": "Línea Maestra"
+    },
+    {
+      "id": "partagas-salomones",
+      "nombre": "Salomones",
+      "vitola": "salomon",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 618
+    },
+    {
+      "id": "partagas-seleccion-privada",
+      "nombre": "Selección Privada",
+      "vitola": "magnum-50",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 827,
+      "anio": 2014
+    },
+    {
+      "id": "partagas-serie-d-no-3",
+      "nombre": "Serie D No. 3",
+      "vitola": "coronas-gordas",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 642,
+      "anio": 2001
+    },
+    {
+      "id": "partagas-serie-d-no-4",
+      "nombre": "Serie D No. 4",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 61,
+      "linea": "Línea Serie"
+    },
+    {
+      "id": "partagas-serie-d-no-4-tubo",
+      "nombre": "Serie D No. 4 Tubo",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 601,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Serie"
+    },
+    {
+      "id": "partagas-serie-d-no-5",
+      "nombre": "Serie D No. 5",
+      "vitola": "d-no5",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 634,
+      "linea": "Línea Serie"
+    },
+    {
+      "id": "partagas-serie-d-no-5-tubo",
+      "nombre": "Serie D No. 5 Tubo",
+      "vitola": "d-no5",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1749,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Serie"
+    },
+    {
+      "id": "partagas-serie-d-no-6",
+      "nombre": "Serie D No. 6",
+      "vitola": "d-no-6",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 846,
+      "linea": "Línea Serie"
+    },
+    {
+      "id": "partagas-serie-e-no-2",
+      "nombre": "Serie E No.2",
+      "vitola": "duke",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 762,
+      "linea": "Línea Serie"
+    },
+    {
+      "id": "partagas-serie-e-no-2-gran-reserva-cosecha-2015",
+      "nombre": "Serie E No. 2 Gran Reserva Cosecha 2015",
+      "vitola": "duke",
+      "edicion": "gran_reserva",
+      "fortaleza": 5,
+      "vitolario": 1605
+    },
+    {
+      "id": "partagas-serie-p-no-2",
+      "nombre": "Serie P No.2",
+      "vitola": "piramides",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 96,
+      "linea": "Línea Serie"
+    },
+    {
+      "id": "partagas-serie-p-no-2-tubo",
+      "nombre": "Serie P No. 2 Tubo",
+      "vitola": "piramides",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 556,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Serie"
+    },
+    {
+      "id": "partagas-shorts",
+      "nombre": "Shorts",
+      "vitola": "minutos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 71
+    },
+    {
+      "id": "partagas-super-partagas",
+      "nombre": "Super Partagás",
+      "vitola": "cremas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 79
+    },
+    {
+      "id": "partagas-tropicales",
+      "nombre": "Tropicales",
+      "vitola": "flautas",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 1765
+    }
+  ]
+}

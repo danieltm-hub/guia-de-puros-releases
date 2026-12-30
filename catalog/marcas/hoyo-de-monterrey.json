@@ -1,0 +1,267 @@
+{
+  "id": "hoyo-de-monterrey",
+  "nombre": "Hoyo de Monterrey",
+  "fortaleza": 1,
+  "color": "#8E1B1B",
+  "descripcion": "Una de las grandes marcas suaves, delicada y aromática. Destacan la línea Epicure y la serie Le Hoyo.",
+  "habanos": [
+    {
+      "id": "hoyo-de-monterrey-coronations",
+      "nombre": "Coronations",
+      "vitola": "petit-coronas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 162,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "hoyo-de-monterrey-double-coronas",
+      "nombre": "Double Coronas",
+      "vitola": "prominentes",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 146
+    },
+    {
+      "id": "hoyo-de-monterrey-double-coronas-gran-reserva-cosecha-2013-2019",
+      "nombre": "Double Coronas Gran Reserva Cosecha 2013 - 2019",
+      "vitola": "prominentes",
+      "edicion": "gran_reserva",
+      "fortaleza": 1,
+      "vitolario": 1718
+    },
+    {
+      "id": "hoyo-de-monterrey-elegantes",
+      "nombre": "Elegantes",
+      "vitola": "tacos",
+      "edicion": "casa_del_habano",
+      "fortaleza": 1,
+      "vitolario": 1502
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-especial",
+      "nombre": "Epicure Especial",
+      "vitola": "gordito",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 557,
+      "linea": "Línea Epicure"
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-especial-edicion-limitada",
+      "nombre": "Epicure Especial Edición Limitada",
+      "vitola": "gordito",
+      "edicion": "limitada",
+      "fortaleza": 1,
+      "vitolario": 646,
+      "anio": 2004
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-especial-tubo",
+      "nombre": "Epicure Especial Tubo",
+      "vitola": "gordito",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 590,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Epicure"
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-no-1",
+      "nombre": "Epicure No. 1",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 151,
+      "linea": "Línea Epicure"
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-no-1-tubo",
+      "nombre": "Epicure No. 1 Tubo",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 716,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Epicure"
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-no-2",
+      "nombre": "Epicure No.2",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 143,
+      "linea": "Línea Epicure"
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-no-2-reserva-cosecha-2012-2016",
+      "nombre": "Epicure No.2 Reserva Cosecha 2012-2016",
+      "vitola": "robustos",
+      "edicion": "reserva",
+      "fortaleza": 1,
+      "vitolario": 1759
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-no-2-tubo",
+      "nombre": "Epicure No.2 Tubo",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1744,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Epicure"
+    },
+    {
+      "id": "hoyo-de-monterrey-epicure-no-3",
+      "nombre": "Epicure No.3",
+      "vitola": "originales",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1796,
+      "linea": "Línea Epicure"
+    },
+    {
+      "id": "hoyo-de-monterrey-escogidos",
+      "nombre": "Escogidos",
+      "vitola": "paco",
+      "edicion": "casa_del_habano",
+      "fortaleza": 1,
+      "vitolario": 1509
+    },
+    {
+      "id": "hoyo-de-monterrey-le-hoyo-de-rio-seco",
+      "nombre": "Le Hoyo de Río Seco",
+      "vitola": "aromosos",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1746,
+      "linea": "Serie Le Hoyo"
+    },
+    {
+      "id": "hoyo-de-monterrey-le-hoyo-de-rio-seco-tubo",
+      "nombre": "Le Hoyo de Río Seco Tubo",
+      "vitola": "aromosos",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1747,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Serie Le Hoyo"
+    },
+    {
+      "id": "hoyo-de-monterrey-le-hoyo-de-san-juan",
+      "nombre": "Le Hoyo de San Juan",
+      "vitola": "geniales",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 839,
+      "linea": "Serie Le Hoyo"
+    },
+    {
+      "id": "hoyo-de-monterrey-le-hoyo-de-san-juan-tubo",
+      "nombre": "Le Hoyo de San Juan Tubo",
+      "vitola": "geniales",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1745,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Serie Le Hoyo"
+    },
+    {
+      "id": "hoyo-de-monterrey-le-hoyo-du-depute",
+      "nombre": "Le Hoyo Du Député",
+      "vitola": "trabucos",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 167,
+      "linea": "Serie Le Hoyo"
+    },
+    {
+      "id": "hoyo-de-monterrey-le-hoyo-du-maire",
+      "nombre": "Le Hoyo Du Maire",
+      "vitola": "entreactos",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 171,
+      "linea": "Serie Le Hoyo"
+    },
+    {
+      "id": "hoyo-de-monterrey-le-hoyo-san-luis",
+      "nombre": "Le Hoyo San Luis",
+      "vitola": "fragancias",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1816,
+      "linea": "Serie Le Hoyo"
+    },
+    {
+      "id": "hoyo-de-monterrey-maravillas",
+      "nombre": "Maravillas",
+      "vitola": "maravillas",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1769
+    },
+    {
+      "id": "hoyo-de-monterrey-monterreyes",
+      "nombre": "Monterreyes",
+      "vitola": "maravillas-nro-4",
+      "edicion": "limitada",
+      "fortaleza": 1,
+      "vitolario": 1777
+    },
+    {
+      "id": "hoyo-de-monterrey-monterreyes-no-4",
+      "nombre": "Monterreyes No. 4",
+      "vitola": "maravillas-nro-4",
+      "edicion": "limitada",
+      "fortaleza": 1,
+      "vitolario": 1801
+    },
+    {
+      "id": "hoyo-de-monterrey-palmas-extra",
+      "nombre": "Palmas Extra",
+      "vitola": "cremas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 166
+    },
+    {
+      "id": "hoyo-de-monterrey-particulares",
+      "nombre": "Particulares",
+      "vitola": "gran-corona",
+      "edicion": "limitada",
+      "fortaleza": 1,
+      "vitolario": 653,
+      "anio": 2001
+    },
+    {
+      "id": "hoyo-de-monterrey-petit-robustos",
+      "nombre": "Petit Robustos",
+      "vitola": "petit-robustos",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 173
+    },
+    {
+      "id": "hoyo-de-monterrey-souvenir-de-luxe",
+      "nombre": "Souvenir de Luxe",
+      "vitola": "petit-coronas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1519
+    }
+  ]
+}

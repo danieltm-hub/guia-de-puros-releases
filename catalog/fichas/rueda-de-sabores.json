@@ -1,0 +1,153 @@
+{
+  "id": "rueda-de-sabores",
+  "nombre": "Rueda de sabores",
+  "descripcion": "Seis familias de sabor, según la rueda de Holt's Cigar Company, y puntuación sobre 100",
+  "secciones": [
+    {
+      "titulo": "Sabores",
+      "campos": [
+        {
+          "id": "cafe",
+          "nombre": "Café",
+          "tipo": "multiple",
+          "opciones": [
+            "Café de tueste claro",
+            "Café con crema",
+            "Café de tueste oscuro",
+            "Espresso"
+          ]
+        },
+        {
+          "id": "frutos_secos",
+          "nombre": "Frutos secos",
+          "tipo": "multiple",
+          "opciones": [
+            "Almendra",
+            "Anacardo",
+            "Castaña",
+            "Cacahuete",
+            "Nuez"
+          ]
+        },
+        {
+          "id": "dulces",
+          "nombre": "Dulces",
+          "tipo": "multiple",
+          "opciones": [
+            "Cacao",
+            "Caramelo",
+            "Chocolate negro",
+            "Arce",
+            "Chocolate con leche",
+            "Melaza"
+          ]
+        },
+        {
+          "id": "madera_vegetales",
+          "nombre": "Madera y vegetales",
+          "tipo": "multiple",
+          "opciones": [
+            "Cedro",
+            "Cereales",
+            "Hierba",
+            "Nogal americano",
+            "Roble",
+            "Té"
+          ]
+        },
+        {
+          "id": "naturales",
+          "nombre": "Naturales",
+          "tipo": "multiple",
+          "opciones": [
+            "Establo",
+            "Tierra",
+            "Cuero",
+            "Moho",
+            "Sal"
+          ]
+        },
+        {
+          "id": "especias",
+          "nombre": "Hierbas y especias",
+          "tipo": "multiple",
+          "opciones": [
+            "Pimienta negra",
+            "Pimienta blanca",
+            "Pimienta verde",
+            "Pimienta roja",
+            "Cayena",
+            "Canela",
+            "Clavo"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Impresiones",
+      "campos": [
+        {
+          "id": "fortaleza",
+          "nombre": "Fortaleza percibida",
+          "tipo": "opcion",
+          "opciones": [
+            "Suave",
+            "Suave a media",
+            "Media",
+            "Media a fuerte",
+            "Fuerte"
+          ]
+        },
+        {
+          "id": "final",
+          "nombre": "Final",
+          "ayuda": "Cuánto permanece el sabor en el paladar",
+          "tipo": "opcion",
+          "opciones": [
+            "Corto",
+            "Medio",
+            "Largo"
+          ]
+        },
+        {
+          "id": "observaciones",
+          "nombre": "Observaciones",
+          "tipo": "texto"
+        }
+      ]
+    },
+    {
+      "titulo": "Puntuación",
+      "campos": [
+        {
+          "id": "apariencia",
+          "nombre": "Apariencia",
+          "ayuda": "Capa, construcción y acabado",
+          "tipo": "puntos",
+          "max": 25
+        },
+        {
+          "id": "fumada",
+          "nombre": "Comportamiento",
+          "ayuda": "Tiro, combustión y ceniza",
+          "tipo": "puntos",
+          "max": 25
+        },
+        {
+          "id": "sabor",
+          "nombre": "Sabor",
+          "ayuda": "Intensidad, equilibrio y evolución",
+          "tipo": "puntos",
+          "max": 25
+        },
+        {
+          "id": "impresion",
+          "nombre": "Impresión general",
+          "ayuda": "Lo que te llevas al terminar",
+          "tipo": "puntos",
+          "max": 25
+        }
+      ]
+    }
+  ]
+}

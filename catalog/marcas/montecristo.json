@@ -1,0 +1,354 @@
+{
+  "id": "montecristo",
+  "nombre": "Montecristo",
+  "fortaleza": 4,
+  "anio": 1935,
+  "color": "#5A3A22",
+  "descripcion": "Creada en 1935 y bautizada por El conde de Montecristo. Es la referencia del sabor clásico del Habano, de medio a fuerte.",
+  "habanos": [
+    {
+      "id": "montecristo-almirante",
+      "nombre": "Almirante",
+      "vitola": "lusitanias",
+      "edicion": "casa_del_habano",
+      "fortaleza": 4,
+      "vitolario": 1794
+    },
+    {
+      "id": "montecristo-brillantes",
+      "nombre": "Brillantes",
+      "vitola": "venerables",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1807
+    },
+    {
+      "id": "montecristo-churchills-anejados",
+      "nombre": "Churchills Añejados",
+      "vitola": "julieta-no2",
+      "edicion": "anejados",
+      "fortaleza": 4,
+      "vitolario": 816
+    },
+    {
+      "id": "montecristo-double-edmundo",
+      "nombre": "Double Edmundo",
+      "vitola": "dobles",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 840,
+      "linea": "Línea Edmundo"
+    },
+    {
+      "id": "montecristo-dumas",
+      "nombre": "Dumas",
+      "vitola": "prominente-corto",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1731,
+      "linea": "Línea 1935"
+    },
+    {
+      "id": "montecristo-eagle",
+      "nombre": "Eagle",
+      "vitola": "geniales",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 563,
+      "linea": "Línea Open"
+    },
+    {
+      "id": "montecristo-eagle-tubo",
+      "nombre": "Eagle Tubo",
+      "vitola": "geniales",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 621,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Open"
+    },
+    {
+      "id": "montecristo-edmundo",
+      "nombre": "Edmundo",
+      "vitola": "edmundo",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 56,
+      "linea": "Línea Edmundo"
+    },
+    {
+      "id": "montecristo-edmundo-tubos",
+      "nombre": "Edmundo Tubos",
+      "vitola": "edmundo",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 58,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Edmundo"
+    },
+    {
+      "id": "montecristo-elba",
+      "nombre": "Elba",
+      "vitola": "encantos",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1815
+    },
+    {
+      "id": "montecristo-gran-piramides",
+      "nombre": "Gran Pirámides",
+      "vitola": "gran-piramides",
+      "edicion": "casa_del_habano",
+      "fortaleza": 4,
+      "vitolario": 1773,
+      "anio": 2018
+    },
+    {
+      "id": "montecristo-herederos",
+      "nombre": "Herederos",
+      "vitola": "cazadores-especiales",
+      "edicion": "casa_del_habano",
+      "fortaleza": 4,
+      "vitolario": 1732
+    },
+    {
+      "id": "montecristo-joyitas",
+      "nombre": "Joyitas",
+      "vitola": "laguito-no3",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 54
+    },
+    {
+      "id": "montecristo-junior",
+      "nombre": "Junior",
+      "vitola": "trabucos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 561,
+      "linea": "Línea Open"
+    },
+    {
+      "id": "montecristo-junior-tubo",
+      "nombre": "Junior Tubo",
+      "vitola": "trabucos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 656,
+      "linea": "Línea Open"
+    },
+    {
+      "id": "montecristo-leyenda",
+      "nombre": "Leyenda",
+      "vitola": "maravillas-nro-2",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1733,
+      "linea": "Línea 1935"
+    },
+    {
+      "id": "montecristo-maltes",
+      "nombre": "Maltes",
+      "vitola": "sobresalientes",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1734,
+      "linea": "Línea 1935"
+    },
+    {
+      "id": "montecristo-master",
+      "nombre": "Master",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 562,
+      "linea": "Línea Open"
+    },
+    {
+      "id": "montecristo-master-tubo",
+      "nombre": "Master Tubo",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 595,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Open"
+    },
+    {
+      "id": "montecristo-media-corona",
+      "nombre": "Media Corona",
+      "vitola": "half-corona",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1563
+    },
+    {
+      "id": "montecristo-montecristo-a",
+      "nombre": "Montecristo A",
+      "vitola": "gran-corona",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 30
+    },
+    {
+      "id": "montecristo-montecristo-especial",
+      "nombre": "Montecristo Especial",
+      "vitola": "laguito-no1",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 52
+    },
+    {
+      "id": "montecristo-montecristo-especial-no-2",
+      "nombre": "Montecristo Especial No. 2",
+      "vitola": "laguito-no2",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 53
+    },
+    {
+      "id": "montecristo-montecristo-no-1",
+      "nombre": "Montecristo No.1",
+      "vitola": "cervantes",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 32
+    },
+    {
+      "id": "montecristo-montecristo-no-2",
+      "nombre": "Montecristo No.2",
+      "vitola": "piramides",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 28
+    },
+    {
+      "id": "montecristo-montecristo-no-3",
+      "nombre": "Montecristo No.3",
+      "vitola": "coronas",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 34
+    },
+    {
+      "id": "montecristo-montecristo-no-4",
+      "nombre": "Montecristo No.4",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 41
+    },
+    {
+      "id": "montecristo-montecristo-no-5",
+      "nombre": "Montecristo No.5",
+      "vitola": "perlas",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 49
+    },
+    {
+      "id": "montecristo-montecristo-petit-no-2",
+      "nombre": "Montecristo Petit No. 2",
+      "vitola": "petit-no-2",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 841
+    },
+    {
+      "id": "montecristo-montecristo-tubos",
+      "nombre": "Montecristo Tubos",
+      "vitola": "coronas-grandes",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 38,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "montecristo-petit-edmundo",
+      "nombre": "Petit Edmundo",
+      "vitola": "petit-edmundo",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 365,
+      "linea": "Línea Edmundo"
+    },
+    {
+      "id": "montecristo-petit-edmundo-tubo",
+      "nombre": "Petit Edmundo Tubo",
+      "vitola": "petit-edmundo",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 623,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Edmundo"
+    },
+    {
+      "id": "montecristo-petit-tubos",
+      "nombre": "Petit Tubos",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 45,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "montecristo-regata",
+      "nombre": "Regata",
+      "vitola": "forum",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 564,
+      "linea": "Línea Open"
+    },
+    {
+      "id": "montecristo-regata-tubo",
+      "nombre": "Regata Tubo",
+      "vitola": "forum",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 622,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea Open"
+    },
+    {
+      "id": "montecristo-robustos",
+      "nombre": "Robustos",
+      "vitola": "robustos",
+      "edicion": "limitada",
+      "fortaleza": 4,
+      "vitolario": 640,
+      "anio": 2000
+    },
+    {
+      "id": "montecristo-supremos",
+      "nombre": "Supremos",
+      "vitola": "montesco",
+      "edicion": "limitada",
+      "fortaleza": 4,
+      "vitolario": 1576
+    },
+    {
+      "id": "montecristo-wide-edmundo",
+      "nombre": "Wide Edmundo",
+      "vitola": "duke-nro3",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1748,
+      "linea": "Línea Edmundo"
+    }
+  ]
+}

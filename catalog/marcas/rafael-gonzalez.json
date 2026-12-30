@@ -1,0 +1,41 @@
+{
+  "id": "rafael-gonzalez",
+  "nombre": "Rafael González",
+  "fortaleza": 1,
+  "color": "#7C5A3A",
+  "descripcion": "Marca suave y refinada de vitolario corto y formatos tradicionales.",
+  "habanos": [
+    {
+      "id": "rafael-gonzalez-coronas-de-lonsdales",
+      "nombre": "Coronas de Lonsdales",
+      "vitola": "hermosos-no4",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 1641
+    },
+    {
+      "id": "rafael-gonzalez-panetelas-extra",
+      "nombre": "Panetelas Extra",
+      "vitola": "vegueritos-mano",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 313
+    },
+    {
+      "id": "rafael-gonzalez-perlas",
+      "nombre": "Perlas",
+      "vitola": "perlas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 855
+    },
+    {
+      "id": "rafael-gonzalez-petit-coronas",
+      "nombre": "Petit Coronas",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 1,
+      "vitolario": 309
+    }
+  ]
+}

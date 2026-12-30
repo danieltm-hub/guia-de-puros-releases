@@ -1,0 +1,340 @@
+{
+  "id": "cohiba",
+  "nombre": "Cohiba",
+  "fortaleza": 4,
+  "anio": 1966,
+  "color": "#1A1A1A",
+  "descripcion": "La marca más emblemática del Habano. Nació en 1966 para regalos oficiales y desde 1982 está a la venta. Reúne varias líneas: Clásica, 1492, Maduro 5 y Behike.",
+  "habanos": [
+    {
+      "id": "cohiba-55-aniversario",
+      "nombre": "55 Aniversario",
+      "vitola": "victoria",
+      "edicion": "limitada",
+      "fortaleza": 3,
+      "vitolario": 1775
+    },
+    {
+      "id": "cohiba-ambar",
+      "nombre": "Ambar",
+      "vitola": "placeres",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1740
+    },
+    {
+      "id": "cohiba-behike-58",
+      "nombre": "Behike 58",
+      "vitola": "laguito-no-7",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 1811,
+      "linea": "Línea Behike"
+    },
+    {
+      "id": "cohiba-bhk-52",
+      "nombre": "BHK 52",
+      "vitola": "laguito-no4",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 657,
+      "linea": "Línea Behike"
+    },
+    {
+      "id": "cohiba-bhk-54",
+      "nombre": "BHK 54",
+      "vitola": "laguito-no5",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 658,
+      "linea": "Línea Behike"
+    },
+    {
+      "id": "cohiba-bhk-56",
+      "nombre": "BHK 56",
+      "vitola": "laguito-no6",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 659,
+      "linea": "Línea Behike"
+    },
+    {
+      "id": "cohiba-coronas-especiales",
+      "nombre": "Coronas Especiales",
+      "vitola": "laguito-no2",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 17,
+      "linea": "Línea Clásica"
+    },
+    {
+      "id": "cohiba-esplendidos",
+      "nombre": "Espléndidos",
+      "vitola": "julieta-no2",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 5,
+      "linea": "Línea Clásica"
+    },
+    {
+      "id": "cohiba-exquisitos",
+      "nombre": "Exquisitos",
+      "vitola": "seoane",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 21,
+      "linea": "Línea Clásica"
+    },
+    {
+      "id": "cohiba-genios",
+      "nombre": "Genios",
+      "vitola": "genios-5",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 358,
+      "linea": "Línea Maduro 5"
+    },
+    {
+      "id": "cohiba-ideales",
+      "nombre": "Ideales",
+      "vitola": "modernas",
+      "edicion": "casa_del_habano",
+      "fortaleza": 4,
+      "vitolario": 1762
+    },
+    {
+      "id": "cohiba-lanceros",
+      "nombre": "Lanceros",
+      "vitola": "laguito-no1",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 19,
+      "linea": "Línea Clásica"
+    },
+    {
+      "id": "cohiba-magicos",
+      "nombre": "Mágicos",
+      "vitola": "magicos-5",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 360,
+      "linea": "Línea Maduro 5"
+    },
+    {
+      "id": "cohiba-novedosos",
+      "nombre": "Novedosos",
+      "vitola": "robustos2",
+      "edicion": "casa_del_habano",
+      "fortaleza": 4,
+      "vitolario": 1462
+    },
+    {
+      "id": "cohiba-panetelas",
+      "nombre": "Panetelas",
+      "vitola": "laguito-no3",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 23,
+      "linea": "Línea Clásica"
+    },
+    {
+      "id": "cohiba-piramide-extra",
+      "nombre": "Pirámide Extra",
+      "vitola": "piramide-extra",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 814
+    },
+    {
+      "id": "cohiba-piramides",
+      "nombre": "Pirámides",
+      "vitola": "piramides",
+      "edicion": "limitada",
+      "fortaleza": 4,
+      "vitolario": 638,
+      "anio": 2001
+    },
+    {
+      "id": "cohiba-piramides-extra-tubo",
+      "nombre": "Pirámides Extra Tubo",
+      "vitola": "piramide-extra",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1456,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "cohiba-robustos",
+      "nombre": "Robustos",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1,
+      "linea": "Línea Clásica"
+    },
+    {
+      "id": "cohiba-robustos-reserva-cosecha-2014-2018",
+      "nombre": "Robustos Reserva Cosecha 2014-2018",
+      "vitola": "robustos",
+      "edicion": "reserva",
+      "fortaleza": 4,
+      "vitolario": 1760
+    },
+    {
+      "id": "cohiba-robustos-tubo",
+      "nombre": "Robustos Tubo",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1739,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "cohiba-secretos",
+      "nombre": "Secretos",
+      "vitola": "secretos",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 359,
+      "linea": "Línea Maduro 5"
+    },
+    {
+      "id": "cohiba-siglo-i",
+      "nombre": "Siglo I",
+      "vitola": "perlas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 15,
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-i-tubo",
+      "nombre": "Siglo I Tubo",
+      "vitola": "perlas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 579,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-ii",
+      "nombre": "Siglo II",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 11,
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-ii-tubo",
+      "nombre": "Siglo II Tubo",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 12,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-iii",
+      "nombre": "Siglo III",
+      "vitola": "coronas-grandes",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 13,
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-iii-tubo",
+      "nombre": "Siglo III Tubo",
+      "vitola": "coronas-grandes",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 14,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-iv",
+      "nombre": "Siglo IV",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 7,
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-iv-tubo",
+      "nombre": "Siglo IV Tubo",
+      "vitola": "coronas-gordas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 8,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-v",
+      "nombre": "Siglo V",
+      "vitola": "dalias",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 9,
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-v-tubo",
+      "nombre": "Siglo V Tubo",
+      "vitola": "dalias",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 10,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-vi",
+      "nombre": "Siglo VI",
+      "vitola": "canonazo",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 3,
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-siglo-vi-tubo",
+      "nombre": "Siglo VI Tubo",
+      "vitola": "canonazo",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 27,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      },
+      "linea": "Línea 1492"
+    },
+    {
+      "id": "cohiba-talisman",
+      "nombre": "Talisman",
+      "vitola": "sublime-nro-1",
+      "edicion": "limitada",
+      "fortaleza": 4,
+      "vitolario": 1721
+    }
+  ]
+}

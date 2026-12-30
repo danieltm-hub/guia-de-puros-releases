@@ -1,0 +1,124 @@
+{
+  "id": "bolivar",
+  "nombre": "Bolívar",
+  "fortaleza": 5,
+  "anio": 1902,
+  "color": "#A8231C",
+  "descripcion": "Lleva el nombre de Simón Bolívar. Es una de las marcas de mayor fortaleza y sabor, muy apreciada por fumadores expertos.",
+  "habanos": [
+    {
+      "id": "bolivar-belicosos-finos",
+      "nombre": "Belicosos Finos",
+      "vitola": "campanas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 192
+    },
+    {
+      "id": "bolivar-belicosos-finos-reserva-cosecha-2016-2020",
+      "nombre": "Belicosos Finos Reserva Cosecha 2016 - 2020",
+      "vitola": "campanas",
+      "edicion": "reserva",
+      "fortaleza": 5,
+      "vitolario": 1437
+    },
+    {
+      "id": "bolivar-bolivar-tubos-no-2",
+      "nombre": "Bolívar Tubos No.2",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 202,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "bolivar-bolivar-tubos-no-3",
+      "nombre": "Bolívar Tubos No.3",
+      "vitola": "placeras",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 207,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "bolivar-coronas-junior",
+      "nombre": "Coronas Junior",
+      "vitola": "minutos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 205
+    },
+    {
+      "id": "bolivar-libertador",
+      "nombre": "Libertador",
+      "vitola": "sublimes",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 690
+    },
+    {
+      "id": "bolivar-mundiales",
+      "nombre": "Mundiales",
+      "vitola": "oreilly",
+      "edicion": "casa_del_habano",
+      "fortaleza": 5,
+      "vitolario": 1440
+    },
+    {
+      "id": "bolivar-petit-coronas",
+      "nombre": "Petit Coronas",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 203
+    },
+    {
+      "id": "bolivar-regentes",
+      "nombre": "Regentes",
+      "vitola": "discretos",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 1776
+    },
+    {
+      "id": "bolivar-royal-coronas",
+      "nombre": "Royal Coronas",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 194
+    },
+    {
+      "id": "bolivar-royal-coronas-tubo",
+      "nombre": "Royal Coronas Tubo",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 5,
+      "vitolario": 667,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "bolivar-soberano",
+      "nombre": "Soberano",
+      "vitola": "duke",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 1442
+    },
+    {
+      "id": "bolivar-super-coronas",
+      "nombre": "Super Coronas",
+      "vitola": "hermoso-no-3",
+      "edicion": "limitada",
+      "fortaleza": 5,
+      "vitolario": 828,
+      "anio": 2014
+    }
+  ]
+}

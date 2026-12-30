@@ -1,0 +1,50 @@
+{
+  "id": "sancho-panza",
+  "nombre": "Sancho Panza",
+  "fortaleza": 3,
+  "anio": 1848,
+  "color": "#8A5A2B",
+  "descripcion": "Marca registrada en 1848 y bautizada por el escudero de Don Quijote. Sabor medio.",
+  "habanos": [
+    {
+      "id": "sancho-panza-belicosos",
+      "nombre": "Belicosos",
+      "vitola": "campanas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 293
+    },
+    {
+      "id": "sancho-panza-el-rey",
+      "nombre": "El Rey",
+      "vitola": "laguito-no1",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1697
+    },
+    {
+      "id": "sancho-panza-gran-quixote",
+      "nombre": "Gran Quixote",
+      "vitola": "romeo",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1790
+    },
+    {
+      "id": "sancho-panza-non-plus",
+      "nombre": "Non Plus",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 298
+    },
+    {
+      "id": "sancho-panza-omhpo",
+      "nombre": "OMHPOΣ",
+      "vitola": "magnum-54",
+      "edicion": "regional",
+      "fortaleza": 3,
+      "vitolario": 1791
+    }
+  ]
+}

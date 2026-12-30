@@ -1,0 +1,308 @@
+{
+  "id": "romeo-y-julieta",
+  "nombre": "Romeo y Julieta",
+  "fortaleza": 3,
+  "anio": 1875,
+  "color": "#A61C28",
+  "descripcion": "Marca de 1875 con uno de los vitolarios más amplios. Equilibrada y aromática; sus Churchills recuerdan la visita de Winston Churchill a Cuba en 1946.",
+  "habanos": [
+    {
+      "id": "romeo-y-julieta-amantes",
+      "nombre": "Amantes",
+      "vitola": "sobresalientes",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1813
+    },
+    {
+      "id": "romeo-y-julieta-belicosos",
+      "nombre": "Belicosos",
+      "vitola": "campanas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 99
+    },
+    {
+      "id": "romeo-y-julieta-belvederes",
+      "nombre": "Belvederes",
+      "vitola": "belvederes",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 125
+    },
+    {
+      "id": "romeo-y-julieta-cazadores",
+      "nombre": "Cazadores",
+      "vitola": "cazadores",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 106
+    },
+    {
+      "id": "romeo-y-julieta-cedros-de-luxe",
+      "nombre": "Cedros de Luxe",
+      "vitola": "gordito",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1659
+    },
+    {
+      "id": "romeo-y-julieta-cedros-de-luxe-no-2",
+      "nombre": "Cedros de Luxe No.2",
+      "vitola": "coronas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 108
+    },
+    {
+      "id": "romeo-y-julieta-cedros-de-luxe-no-3",
+      "nombre": "Cedros de Luxe No.3",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 110
+    },
+    {
+      "id": "romeo-y-julieta-churchills",
+      "nombre": "Churchills",
+      "vitola": "julieta-no2",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 101
+    },
+    {
+      "id": "romeo-y-julieta-churchills-anejados",
+      "nombre": "Churchills Añejados",
+      "vitola": "julieta-no2",
+      "edicion": "anejados",
+      "fortaleza": 3,
+      "vitolario": 1663
+    },
+    {
+      "id": "romeo-y-julieta-churchills-tubo",
+      "nombre": "Churchills Tubo",
+      "vitola": "julieta-no2",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 103,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "romeo-y-julieta-club-kings",
+      "nombre": "Club Kings",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1664
+    },
+    {
+      "id": "romeo-y-julieta-coronitas-en-cedro",
+      "nombre": "Coronitas en Cedro",
+      "vitola": "petit-cetros",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 124
+    },
+    {
+      "id": "romeo-y-julieta-cupidos",
+      "nombre": "Cupidos",
+      "vitola": "veronas",
+      "edicion": "casa_del_habano",
+      "fortaleza": 4,
+      "vitolario": 1795
+    },
+    {
+      "id": "romeo-y-julieta-dianas",
+      "nombre": "Dianas",
+      "vitola": "damas",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1735,
+      "linea": "Línea de Oro"
+    },
+    {
+      "id": "romeo-y-julieta-exhibicion-no-4",
+      "nombre": "Exhibición No. 4",
+      "vitola": "hermosos-no4",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 100
+    },
+    {
+      "id": "romeo-y-julieta-fabulosos-no-2",
+      "nombre": "Fabulosos No. 2",
+      "vitola": "canonazo-no2",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1772
+    },
+    {
+      "id": "romeo-y-julieta-hidalgos",
+      "nombre": "Hidalgos",
+      "vitola": "hidalgos",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1736,
+      "linea": "Línea de Oro"
+    },
+    {
+      "id": "romeo-y-julieta-julieta",
+      "nombre": "Julieta",
+      "vitola": "julieta-no6",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 793
+    },
+    {
+      "id": "romeo-y-julieta-mille-fleurs",
+      "nombre": "Mille Fleurs",
+      "vitola": "petit-coronas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 113
+    },
+    {
+      "id": "romeo-y-julieta-nobles",
+      "nombre": "Nobles",
+      "vitola": "triangulares",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 1737,
+      "linea": "Línea de Oro"
+    },
+    {
+      "id": "romeo-y-julieta-petit-churchills",
+      "nombre": "Petit Churchills",
+      "vitola": "petit-robustos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 815
+    },
+    {
+      "id": "romeo-y-julieta-petit-coronas",
+      "nombre": "Petit Coronas",
+      "vitola": "marevas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 111
+    },
+    {
+      "id": "romeo-y-julieta-petit-julietas",
+      "nombre": "Petit Julietas",
+      "vitola": "entreactos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 126
+    },
+    {
+      "id": "romeo-y-julieta-petit-royales",
+      "nombre": "Petit Royales",
+      "vitola": "caprichos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1754
+    },
+    {
+      "id": "romeo-y-julieta-piramides-anejados",
+      "nombre": "Pirámides Añejados",
+      "vitola": "piramides",
+      "edicion": "anejados",
+      "fortaleza": 3,
+      "vitolario": 817
+    },
+    {
+      "id": "romeo-y-julieta-regalias-de-londres",
+      "nombre": "Regalias de Londres",
+      "vitola": "coronitas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 130
+    },
+    {
+      "id": "romeo-y-julieta-romeo-no-1",
+      "nombre": "Romeo No. 1",
+      "vitola": "cremas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 119,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "romeo-y-julieta-romeo-no-2",
+      "nombre": "Romeo No. 2",
+      "vitola": "petit-coronas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 115,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "romeo-y-julieta-romeo-no-3",
+      "nombre": "Romeo No. 3",
+      "vitola": "coronitas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 127,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "romeo-y-julieta-short-churchills",
+      "nombre": "Short Churchills",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 362
+    },
+    {
+      "id": "romeo-y-julieta-short-churchills-gran-reserva",
+      "nombre": "Short Churchills Gran Reserva",
+      "vitola": "robustos",
+      "edicion": "gran_reserva",
+      "fortaleza": 3,
+      "vitolario": 1808
+    },
+    {
+      "id": "romeo-y-julieta-short-churchills-tubo",
+      "nombre": "Short Churchills Tubo",
+      "vitola": "robustos",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 361,
+      "atributos": {
+        "Presentación": "Disponible en tubo"
+      }
+    },
+    {
+      "id": "romeo-y-julieta-sports-largos",
+      "nombre": "Sports Largos",
+      "vitola": "sports",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 131
+    },
+    {
+      "id": "romeo-y-julieta-tacos",
+      "nombre": "Tacos",
+      "vitola": "tacos-imp",
+      "edicion": "limitada",
+      "fortaleza": 3,
+      "vitolario": 1774
+    },
+    {
+      "id": "romeo-y-julieta-wide-churchills",
+      "nombre": "Wide Churchills",
+      "vitola": "montesco",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 662
+    }
+  ]
+}

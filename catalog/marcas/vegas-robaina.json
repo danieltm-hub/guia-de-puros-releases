@@ -1,0 +1,26 @@
+{
+  "id": "vegas-robaina",
+  "nombre": "Vegas Robaina",
+  "fortaleza": 4,
+  "anio": 1997,
+  "color": "#8D6B2A",
+  "descripcion": "Creada en 1997 como homenaje a la familia Robaina y a los cosecheros cubanos.",
+  "habanos": [
+    {
+      "id": "vegas-robaina-famosos",
+      "nombre": "Famosos",
+      "vitola": "hermosos-no4",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 229
+    },
+    {
+      "id": "vegas-robaina-unicos",
+      "nombre": "Unicos",
+      "vitola": "piramides",
+      "edicion": "regular",
+      "fortaleza": 4,
+      "vitolario": 227
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "trinidad",
+  "nombre": "Trinidad",
+  "fortaleza": 3,
+  "anio": 1969,
+  "color": "#B8962E",
+  "descripcion": "Nacida en 1969 como regalo diplomático y disponible para aficionados desde 1998. Se reconoce por el rabito de la perilla en muchas de sus vitolas.",
+  "habanos": [
+    {
+      "id": "trinidad-cabildos",
+      "nombre": "Cabildos",
+      "vitola": "ilustres",
+      "edicion": "limitada",
+      "fortaleza": 3,
+      "vitolario": 1806
+    },
+    {
+      "id": "trinidad-casilda",
+      "nombre": "Casilda",
+      "vitola": "sobresalientes-nro-2",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1761
+    },
+    {
+      "id": "trinidad-coloniales",
+      "nombre": "Coloniales",
+      "vitola": "coloniales",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 353
+    },
+    {
+      "id": "trinidad-esmeralda",
+      "nombre": "Esmeralda",
+      "vitola": "dinoras",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1755
+    },
+    {
+      "id": "trinidad-fundadores",
+      "nombre": "Fundadores",
+      "vitola": "laguito-especial",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 347
+    },
+    {
+      "id": "trinidad-la-trova",
+      "nombre": "La Trova",
+      "vitola": "canonazo-esp",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1704
+    },
+    {
+      "id": "trinidad-media-luna",
+      "nombre": "Media Luna",
+      "vitola": "marinas",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1756
+    },
+    {
+      "id": "trinidad-reyes",
+      "nombre": "Reyes",
+      "vitola": "reyes",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 355
+    },
+    {
+      "id": "trinidad-robustos-extra",
+      "nombre": "Robustos Extra",
+      "vitola": "dobles",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1803
+    },
+    {
+      "id": "trinidad-topes",
+      "nombre": "Topes",
+      "vitola": "topes",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 1757
+    },
+    {
+      "id": "trinidad-vigia",
+      "nombre": "Vigia",
+      "vitola": "torres",
+      "edicion": "regular",
+      "fortaleza": 3,
+      "vitolario": 847
+    },
+    {
+      "id": "trinidad-villa",
+      "nombre": "Villa",
+      "vitola": "julieta-no-3",
+      "edicion": "casa_del_habano",
+      "fortaleza": 3,
+      "vitolario": 1817
+    }
+  ]
+}
