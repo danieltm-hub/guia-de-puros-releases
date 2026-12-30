@@ -1,0 +1,36 @@
+{
+  "id": "cata-simple",
+  "nombre": "Cata simple",
+  "descripcion": "Cinco puntuaciones e intensidad de las sensaciones",
+  "secciones": [
+    {
+      "titulo": "Puntuación",
+      "campos": [
+        { "id": "presentacion", "nombre": "Presentación", "tipo": "puntos", "max": 10 },
+        { "id": "tiro", "nombre": "Tiro", "tipo": "puntos", "max": 10 },
+        { "id": "combustion", "nombre": "Combustión", "tipo": "puntos", "max": 10 },
+        { "id": "aroma", "nombre": "Aroma", "tipo": "puntos", "max": 10 },
+        { "id": "sabor", "nombre": "Sabor", "tipo": "puntos", "max": 10 }
+      ]
+    },
+    {
+      "titulo": "Sensaciones",
+      "campos": [
+        { "id": "acido", "nombre": "Ácido", "tipo": "medidor", "max": 5 },
+        { "id": "amargo", "nombre": "Amargo", "tipo": "medidor", "max": 5 },
+        { "id": "dulce", "nombre": "Dulce", "tipo": "medidor", "max": 5 },
+        { "id": "salado", "nombre": "Salado", "tipo": "medidor", "max": 5 },
+        { "id": "picor", "nombre": "Picor", "tipo": "medidor", "max": 5 },
+        { "id": "sequedad", "nombre": "Sequedad", "tipo": "medidor", "max": 5 },
+        { "id": "cremosidad", "nombre": "Cremosidad", "tipo": "medidor", "max": 5 }
+      ]
+    },
+    {
+      "titulo": "Notas",
+      "campos": [
+        { "id": "fortaleza", "nombre": "Fortaleza percibida", "tipo": "opcion", "opciones": ["Suave", "Media", "Fuerte"] },
+        { "id": "observaciones", "nombre": "Observaciones", "tipo": "texto" }
+      ]
+    }
+  ]
+}
