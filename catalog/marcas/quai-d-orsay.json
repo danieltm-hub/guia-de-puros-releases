@@ -5,6 +5,7 @@
   "anio": 1974,
   "color": "#C9A227",
   "descripcion": "Creada en 1974 para el mercado francés. Suave y elegante, hoy se distribuye en más países.",
+  "historia": "La creó Cubatabaco en 1974 a petición de Seita, la compañía francesa de tabacos, y solo para Francia. Lleva el nombre de la avenida junto al Sena donde Seita tenía sus oficinas.\n\nDurante décadas fue un secreto del mercado francés. La marca se relanzó después con una imagen nueva y dos vitolas de cepo grueso, No. 50 y No. 54, ya para todo el mundo.\n\nEs suave y elegante, con capas de tono claro.",
   "habanos": [
     {
       "id": "quai-d-orsay-52",
@@ -28,7 +29,11 @@
       "vitola": "petit-belicosos",
       "edicion": "regional",
       "fortaleza": 1,
-      "vitolario": 1623
+      "vitolario": 1623,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Rusia"
+      }
     },
     {
       "id": "quai-d-orsay-ambassadeur",
@@ -36,7 +41,10 @@
       "vitola": "half-corona",
       "edicion": "regional",
       "fortaleza": 1,
-      "vitolario": 1624
+      "vitolario": 1624,
+      "atributos": {
+        "Mercado": "Andorra"
+      }
     },
     {
       "id": "quai-d-orsay-baalbeck",
@@ -44,7 +52,11 @@
       "vitola": "duke",
       "edicion": "regional",
       "fortaleza": 1,
-      "vitolario": 1625
+      "vitolario": 1625,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "Líbano"
+      }
     },
     {
       "id": "quai-d-orsay-belicoso-royal",
@@ -53,7 +65,10 @@
       "edicion": "regional",
       "fortaleza": 1,
       "vitolario": 845,
-      "anio": 2013
+      "anio": 2013,
+      "atributos": {
+        "Mercado": "Francia"
+      }
     },
     {
       "id": "quai-d-orsay-capitolio",
@@ -61,7 +76,11 @@
       "vitola": "sublimes",
       "edicion": "regional",
       "fortaleza": 1,
-      "vitolario": 1626
+      "vitolario": 1626,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "Francia"
+      }
     },
     {
       "id": "quai-d-orsay-clemenceau",
@@ -69,7 +88,11 @@
       "vitola": "julieta-no2",
       "edicion": "regional",
       "fortaleza": 1,
-      "vitolario": 1627
+      "vitolario": 1627,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Francia"
+      }
     },
     {
       "id": "quai-d-orsay-coronas-claro",
@@ -109,7 +132,11 @@
       "vitola": "109",
       "edicion": "regional",
       "fortaleza": 1,
-      "vitolario": 1634
+      "vitolario": 1634,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Suiza"
+      }
     },
     {
       "id": "quai-d-orsay-senadores",
@@ -117,7 +144,8 @@
       "vitola": "hermosos-no2",
       "edicion": "limitada",
       "fortaleza": 1,
-      "vitolario": 1635
+      "vitolario": 1635,
+      "anio": 2019
     }
   ]
 }

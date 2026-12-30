@@ -4,6 +4,7 @@
   "fortaleza": 1,
   "color": "#8E1B1B",
   "descripcion": "Una de las grandes marcas suaves, delicada y aromática. Destacan la línea Epicure y la serie Le Hoyo.",
+  "historia": "Toma el nombre de una vega de San Juan y Martínez, en pleno Vuelta Abajo. En la entrada todavía se lee «Hoyo de Monterrey. José Gener. 1860», en recuerdo de su propietario.\n\nEs la gran marca suave del Habano: ligera de fuerza, aromática y elegante. El Double Coronas es una de sus piezas más admiradas.\n\nLa serie Le Hoyo ofrece formatos con algo más de carácter, y la línea Epicure, los cepos gruesos. El Epicure Especial nació como edición limitada en 2004 y tuvo tanto éxito que en 2008 pasó a la gama fija.",
   "habanos": [
     {
       "id": "hoyo-de-monterrey-coronations",
@@ -30,7 +31,11 @@
       "vitola": "prominentes",
       "edicion": "gran_reserva",
       "fortaleza": 1,
-      "vitolario": 1718
+      "vitolario": 1718,
+      "anio": 2019,
+      "atributos": {
+        "Cosecha": "2013"
+      }
     },
     {
       "id": "hoyo-de-monterrey-elegantes",
@@ -106,7 +111,11 @@
       "vitola": "robustos",
       "edicion": "reserva",
       "fortaleza": 1,
-      "vitolario": 1759
+      "vitolario": 1759,
+      "anio": 2016,
+      "atributos": {
+        "Cosecha": "2012"
+      }
     },
     {
       "id": "hoyo-de-monterrey-epicure-no-2-tubo",
@@ -135,7 +144,8 @@
       "vitola": "paco",
       "edicion": "casa_del_habano",
       "fortaleza": 1,
-      "vitolario": 1509
+      "vitolario": 1509,
+      "anio": 2018
     },
     {
       "id": "hoyo-de-monterrey-le-hoyo-de-rio-seco",
@@ -220,7 +230,8 @@
       "vitola": "maravillas-nro-4",
       "edicion": "limitada",
       "fortaleza": 1,
-      "vitolario": 1777
+      "vitolario": 1777,
+      "anio": 2021
     },
     {
       "id": "hoyo-de-monterrey-monterreyes-no-4",
@@ -228,7 +239,8 @@
       "vitola": "maravillas-nro-4",
       "edicion": "limitada",
       "fortaleza": 1,
-      "vitolario": 1801
+      "vitolario": 1801,
+      "anio": 2021
     },
     {
       "id": "hoyo-de-monterrey-palmas-extra",

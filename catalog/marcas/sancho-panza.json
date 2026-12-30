@@ -5,6 +5,7 @@
   "anio": 1848,
   "color": "#8A5A2B",
   "descripcion": "Marca registrada en 1848 y bautizada por el escudero de Don Quijote. Sabor medio.",
+  "historia": "El primer registro es de 1848. Como Montecristo y Romeo y Julieta, debe su nombre a la literatura: es el escudero de Don Quijote.\n\nSu gama es corta y el guiño continúa en ella: Molinos, durante años su vitola más conocida, recuerda a los gigantes que creyó ver el hidalgo.\n\nTiene una fortaleza media.",
   "habanos": [
     {
       "id": "sancho-panza-belicosos",
@@ -20,7 +21,10 @@
       "vitola": "laguito-no1",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1697
+      "vitolario": 1697,
+      "atributos": {
+        "Mercado": "Asia-Pacífico"
+      }
     },
     {
       "id": "sancho-panza-gran-quixote",
@@ -28,7 +32,11 @@
       "vitola": "romeo",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1790
+      "vitolario": 1790,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "Bélgica y Luxemburgo"
+      }
     },
     {
       "id": "sancho-panza-non-plus",
@@ -44,7 +52,11 @@
       "vitola": "magnum-54",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1791
+      "vitolario": 1791,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Chipre y Grecia"
+      }
     }
   ]
 }

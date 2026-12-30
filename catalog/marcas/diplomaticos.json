@@ -4,6 +4,7 @@
   "fortaleza": 4,
   "color": "#3E6A8F",
   "descripcion": "Marca de producción reducida, conocida entre aficionados por sus ediciones regionales.",
+  "historia": "Se creó en la década de 1960 y comparte muchos rasgos con Montecristo, incluida la costumbre de numerar sus vitolas. En la anilla aparece un carruaje.\n\nTiene una fortaleza media a fuerte y usa hojas de Vuelta Abajo. Con los años su gama se redujo y hoy se la conoce sobre todo por las ediciones regionales, de las que es una de las marcas más frecuentes.\n\nA finales de 2025 presentó Cancilleres, con un estreno mundial en Bulgaria.",
   "habanos": [
     {
       "id": "diplomaticos-cancilleres",
@@ -11,7 +12,8 @@
       "vitola": "centro-fino",
       "edicion": "limitada",
       "fortaleza": 4,
-      "vitolario": 1818
+      "vitolario": 1818,
+      "anio": 2025
     },
     {
       "id": "diplomaticos-coleccion-privada-ii",
@@ -19,7 +21,11 @@
       "vitola": "edmundo",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1467
+      "vitolario": 1467,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "España"
+      }
     },
     {
       "id": "diplomaticos-diplomaticos-no-2",
@@ -35,7 +41,11 @@
       "vitola": "montesco",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1468
+      "vitolario": 1468,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "Bélgica y Luxemburgo"
+      }
     },
     {
       "id": "diplomaticos-el-emisario",
@@ -43,7 +53,11 @@
       "vitola": "gordito",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1469
+      "vitolario": 1469,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Suiza"
+      }
     },
     {
       "id": "diplomaticos-grandes",
@@ -51,7 +65,11 @@
       "vitola": "laguito-especial",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1470
+      "vitolario": 1470,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Alemania"
+      }
     },
     {
       "id": "diplomaticos-leal",
@@ -59,7 +77,11 @@
       "vitola": "duke",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1471
+      "vitolario": 1471,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Cuba"
+      }
     },
     {
       "id": "diplomaticos-lideres",
@@ -67,7 +89,10 @@
       "vitola": "sublimes",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1472
+      "vitolario": 1472,
+      "atributos": {
+        "Mercado": "China"
+      }
     },
     {
       "id": "diplomaticos-protocolo",
@@ -75,7 +100,11 @@
       "vitola": "campanas",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1473
+      "vitolario": 1473,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Rusia"
+      }
     },
     {
       "id": "diplomaticos-reserva-exclusiva",
@@ -83,7 +112,10 @@
       "vitola": "geniales",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1474
+      "vitolario": 1474,
+      "atributos": {
+        "Mercado": "Oriente Medio y África (Phoenicia)"
+      }
     }
   ]
 }

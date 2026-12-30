@@ -1,0 +1,28 @@
+{
+  "id": "conservacion",
+  "orden": 2,
+  "nombre": "Conservar los habanos",
+  "resumen": "Humedad, temperatura y qué hacer si algo va mal.",
+  "secciones": [
+    {
+      "titulo": "Las condiciones",
+      "texto": "Temperatura entre 16 y 18 °C y humedad relativa entre el 65 y el 70 %. Más importante que clavar la cifra es que no haya cambios bruscos.\n\nCon demasiada humedad el puro tira mal y se apaga. Demasiado seco, arde deprisa y pica."
+    },
+    {
+      "titulo": "El humidor",
+      "texto": "Sirve cualquier recipiente cerrado con una fuente de humedad controlada, desde una caja de sobremesa hasta un armario. Pon un higrómetro y compruébalo de vez en cuando.\n\nLos habanos recién llegados tardan unos días en adaptarse. Si puedes, déjalos aparte de los que ya tienes. Si vienen en tubo, sácalos o al menos abre la tapa.\n\nLa nevera no es un buen sitio: reseca el tabaco y le pega olores."
+    },
+    {
+      "titulo": "Si se han secado",
+      "texto": "Recupéralos poco a poco, subiendo la humedad por etapas durante semanas. Si los humedeces de golpe, la tripa se hincha y la capa se raja. Tras meses secos pierden aroma que ya no vuelve."
+    },
+    {
+      "titulo": "Moho",
+      "texto": "El moho blanco y polvoriento aparece cuando la humedad sube de repente. Se quita con un pincel suave y conviene bajar la humedad del humidor. Si es verdoso o ha entrado en la tripa, es mejor desechar el puro."
+    },
+    {
+      "titulo": "Gorgojo",
+      "texto": "Es un insecto pequeño que perfora el tabaco y deja agujeros redondos. Prospera con calor, así que la mejor prevención es no pasar de 18 °C.\n\nSi aparece, aísla la caja y congélala cuatro días dentro de una bolsa cerrada. Los puros dañados no se recuperan, pero salvas el resto. Desde 2005 los habanos se congelan en origen antes de exportarse, y por eso hoy es menos frecuente."
+    }
+  ]
+}

@@ -4,6 +4,7 @@
   "fortaleza": 5,
   "color": "#9E2B25",
   "descripcion": "Marca de producción pequeña, fuerte y con mucho cuerpo.",
+  "historia": "Se fundó antes de la Segunda Guerra Mundial. Hay quien relaciona el nombre con El puente de San Luis Rey, la novela de Thornton Wilder; otros, con el municipio tabacalero de San Luis, en Vuelta Abajo.\n\nEs una marca pequeña y fuerte, muy apreciada por quienes buscan sabores intensos, y frecuente en las ediciones regionales.",
   "habanos": [
     {
       "id": "saint-luis-rey-herfing",
@@ -11,7 +12,11 @@
       "vitola": "duke",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1684
+      "vitolario": 1684,
+      "anio": 2017,
+      "atributos": {
+        "Mercado": "Oriente Medio"
+      }
     },
     {
       "id": "saint-luis-rey-la-cuna",
@@ -19,7 +24,10 @@
       "vitola": "dalias",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1685
+      "vitolario": 1685,
+      "atributos": {
+        "Mercado": "Italia"
+      }
     },
     {
       "id": "saint-luis-rey-pura-vida",
@@ -27,7 +35,11 @@
       "vitola": "magnum-54",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1792
+      "vitolario": 1792,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Costa Rica"
+      }
     },
     {
       "id": "saint-luis-rey-regios",

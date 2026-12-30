@@ -5,6 +5,7 @@
   "anio": 1902,
   "color": "#A8231C",
   "descripcion": "Lleva el nombre de Simón Bolívar. Es una de las marcas de mayor fortaleza y sabor, muy apreciada por fumadores expertos.",
+  "historia": "La marca nació en 1902 y toma el nombre de Simón Bolívar, el Libertador, figura clave de la independencia de buena parte de Sudamérica. Su retrato preside la anilla y la caja.\n\nSu sabor está a la altura del personaje: es una de las marcas más fuertes del catálogo, con tripa y capote de Vuelta Abajo. Durante décadas se torció en la fábrica Partagás de La Habana.\n\nEs una marca para quien ya tiene experiencia. Entre sus ediciones limitadas recientes están Soberano, de 2018, con una vitola de galera que no existía hasta entonces, y Regentes, de 2021.",
   "habanos": [
     {
       "id": "bolivar-belicosos-finos",
@@ -20,7 +21,11 @@
       "vitola": "campanas",
       "edicion": "reserva",
       "fortaleza": 5,
-      "vitolario": 1437
+      "vitolario": 1437,
+      "anio": 2020,
+      "atributos": {
+        "Cosecha": "2016"
+      }
     },
     {
       "id": "bolivar-bolivar-tubos-no-2",
@@ -82,7 +87,8 @@
       "vitola": "discretos",
       "edicion": "limitada",
       "fortaleza": 5,
-      "vitolario": 1776
+      "vitolario": 1776,
+      "anio": 2021
     },
     {
       "id": "bolivar-royal-coronas",
@@ -109,7 +115,8 @@
       "vitola": "duke",
       "edicion": "limitada",
       "fortaleza": 5,
-      "vitolario": 1442
+      "vitolario": 1442,
+      "anio": 2018
     },
     {
       "id": "bolivar-super-coronas",

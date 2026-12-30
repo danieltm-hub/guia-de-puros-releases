@@ -5,6 +5,7 @@
   "anio": 1999,
   "color": "#2F5D8A",
   "descripcion": "Lanzada en 1999 en homenaje al nombre original de la ciudad de La Habana.",
+  "historia": "Se presentó en 1999 y rinde homenaje al nombre original de la ciudad de La Habana.\n\nSus primeras cuatro vitolas llevan nombres de fortalezas: El Morro, La Fuerza, La Punta y El Príncipe. En 2004 se sumaron tres calles de La Habana Vieja: Mercaderes, Oficios y Murallas.\n\nEs suave a media. Varias de sus novedades se han hecho en exclusiva para La Casa del Habano, como Prado, de 2018, y la del 20 aniversario, de 2019.",
   "habanos": [
     {
       "id": "san-cristobal-de-la-habana-20-aniversario",
@@ -12,7 +13,8 @@
       "vitola": "capuleto",
       "edicion": "casa_del_habano",
       "fortaleza": 2,
-      "vitolario": 1687
+      "vitolario": 1687,
+      "anio": 2019
     },
     {
       "id": "san-cristobal-de-la-habana-25-aniversario",
@@ -28,7 +30,10 @@
       "vitola": "petit-edmundo",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1688
+      "vitolario": 1688,
+      "atributos": {
+        "Mercado": "Países Bajos"
+      }
     },
     {
       "id": "san-cristobal-de-la-habana-el-principe",
@@ -44,7 +49,11 @@
       "vitola": "montesco",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1689
+      "vitolario": 1689,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Malasia"
+      }
     },
     {
       "id": "san-cristobal-de-la-habana-jarra-torreon-sch",
@@ -60,7 +69,11 @@
       "vitola": "dobles",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1691
+      "vitolario": 1691,
+      "anio": 2019,
+      "atributos": {
+        "Mercado": "Cuba"
+      }
     },
     {
       "id": "san-cristobal-de-la-habana-la-fuerza",
@@ -84,7 +97,10 @@
       "vitola": "sublimes",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1692
+      "vitolario": 1692,
+      "atributos": {
+        "Mercado": "Andorra"
+      }
     },
     {
       "id": "san-cristobal-de-la-habana-obispo",
@@ -92,7 +108,10 @@
       "vitola": "robustos",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1693
+      "vitolario": 1693,
+      "atributos": {
+        "Mercado": "Austria"
+      }
     },
     {
       "id": "san-cristobal-de-la-habana-prado",
@@ -100,7 +119,8 @@
       "vitola": "petit-piramides",
       "edicion": "casa_del_habano",
       "fortaleza": 2,
-      "vitolario": 1694
+      "vitolario": 1694,
+      "anio": 2018
     },
     {
       "id": "san-cristobal-de-la-habana-reinas",
@@ -116,7 +136,11 @@
       "vitola": "edmundo",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1696
+      "vitolario": 1696,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Portugal"
+      }
     }
   ]
 }

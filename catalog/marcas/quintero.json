@@ -4,6 +4,7 @@
   "fortaleza": 3,
   "color": "#9C3B2E",
   "descripcion": "Marca nacida en Cienfuegos, de sabor medio y precio asequible, elaborada a mano con tripa corta.",
+  "historia": "Es de las pocas marcas que no nacieron en La Habana. Agustín Quintero la fundó en Cienfuegos, la Perla del Sur.\n\nUsa hojas de Vuelta Abajo y se hace a mano con tripa corta. Tiene un sabor medio y un precio accesible, buena puerta de entrada al Habano.",
   "habanos": [
     {
       "id": "quintero-brevas",

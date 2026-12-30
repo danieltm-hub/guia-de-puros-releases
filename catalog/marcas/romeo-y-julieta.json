@@ -5,6 +5,7 @@
   "anio": 1875,
   "color": "#A61C28",
   "descripcion": "Marca de 1875 con uno de los vitolarios más amplios. Equilibrada y aromática; sus Churchills recuerdan la visita de Winston Churchill a Cuba en 1946.",
+  "historia": "Data de 1875 y toma el nombre de la obra de Shakespeare. Tiene uno de los vitolarios más amplios del Habano.\n\nWinston Churchill fue su fumador más famoso. Tras su visita a La Habana en 1946, la marca puso su nombre a la vitola que hoy conoce todo el mundo.\n\nDe ella salió una familia: Short Churchills, en 2006; Wide Churchills, en 2010; y Petit Churchills, en 2012.\n\nEs el habano clásico de sabor medio, equilibrado y aromático.",
   "habanos": [
     {
       "id": "romeo-y-julieta-amantes",
@@ -111,7 +112,8 @@
       "vitola": "veronas",
       "edicion": "casa_del_habano",
       "fortaleza": 4,
-      "vitolario": 1795
+      "vitolario": 1795,
+      "anio": 2023
     },
     {
       "id": "romeo-y-julieta-dianas",
@@ -210,7 +212,8 @@
       "vitola": "piramides",
       "edicion": "anejados",
       "fortaleza": 3,
-      "vitolario": 817
+      "vitolario": 817,
+      "anio": 2015
     },
     {
       "id": "romeo-y-julieta-regalias-de-londres",
@@ -267,7 +270,11 @@
       "vitola": "robustos",
       "edicion": "gran_reserva",
       "fortaleza": 3,
-      "vitolario": 1808
+      "vitolario": 1808,
+      "anio": 2024,
+      "atributos": {
+        "Cosecha": "2019"
+      }
     },
     {
       "id": "romeo-y-julieta-short-churchills-tubo",
@@ -294,7 +301,8 @@
       "vitola": "tacos-imp",
       "edicion": "limitada",
       "fortaleza": 3,
-      "vitolario": 1774
+      "vitolario": 1774,
+      "anio": 2018
     },
     {
       "id": "romeo-y-julieta-wide-churchills",

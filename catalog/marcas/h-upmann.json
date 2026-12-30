@@ -5,6 +5,7 @@
   "anio": 1844,
   "color": "#B3202A",
   "descripcion": "Fundada en 1844 por el banquero alemán Herman Upmann. Sabor suave a medio, con la línea Magnum como referencia en cepos gruesos.",
+  "historia": "Herman Upmann, un banquero alemán aficionado a los puros, se instaló en La Habana y en 1844 abrió una fábrica además de su banco. El banco desapareció; la marca sigue siendo una de las grandes.\n\nLas medallas de sus cajas recuerdan los premios que ganó en exposiciones internacionales del siglo XIX. En su fábrica nació también Montecristo, en 1935.\n\nEs un habano refinado, de suave a medio. La línea Magnum reúne los cepos gruesos, con el 46, el 50 y el 54 como nombres propios. Su primera Reserva llegó en 2014 con el No. 2, y su primera Gran Reserva fue el Sir Winston de la cosecha 2011.",
   "habanos": [
     {
       "id": "h-upmann-connossieur-a",
@@ -12,7 +13,8 @@
       "vitola": "genios",
       "edicion": "casa_del_habano",
       "fortaleza": 2,
-      "vitolario": 1483
+      "vitolario": 1483,
+      "anio": 2013
     },
     {
       "id": "h-upmann-connossieur-b",
@@ -140,7 +142,11 @@
       "vitola": "magnum-50",
       "edicion": "gran_reserva",
       "fortaleza": 2,
-      "vitolario": 1812
+      "vitolario": 1812,
+      "anio": 2025,
+      "atributos": {
+        "Cosecha": "2019"
+      }
     },
     {
       "id": "h-upmann-magnum-50-tubo",
@@ -169,7 +175,8 @@
       "vitola": "singulares",
       "edicion": "limitada",
       "fortaleza": 2,
-      "vitolario": 1802
+      "vitolario": 1802,
+      "anio": 2024
     },
     {
       "id": "h-upmann-majestic",
@@ -185,7 +192,8 @@
       "vitola": "cosacos",
       "edicion": "casa_del_habano",
       "fortaleza": 2,
-      "vitolario": 1495
+      "vitolario": 1495,
+      "anio": 2010
     },
     {
       "id": "h-upmann-petit-coronas",
@@ -201,7 +209,8 @@
       "vitola": "mareva-gruesa",
       "edicion": "limitada",
       "fortaleza": 2,
-      "vitolario": 1496
+      "vitolario": 1496,
+      "anio": 2018
     },
     {
       "id": "h-upmann-royal-robusto",
@@ -209,7 +218,8 @@
       "vitola": "edmundo",
       "edicion": "casa_del_habano",
       "fortaleza": 2,
-      "vitolario": 1498
+      "vitolario": 1498,
+      "anio": 2011
     },
     {
       "id": "h-upmann-sir-winston",
@@ -225,7 +235,11 @@
       "vitola": "julieta-no2",
       "edicion": "gran_reserva",
       "fortaleza": 2,
-      "vitolario": 1758
+      "vitolario": 1758,
+      "anio": 2017,
+      "atributos": {
+        "Cosecha": "2011"
+      }
     },
     {
       "id": "h-upmann-super-magnum",
@@ -249,7 +263,11 @@
       "vitola": "piramides",
       "edicion": "reserva",
       "fortaleza": 2,
-      "vitolario": 848
+      "vitolario": 848,
+      "anio": 2014,
+      "atributos": {
+        "Cosecha": "2010"
+      }
     }
   ]
 }

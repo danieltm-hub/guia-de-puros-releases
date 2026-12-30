@@ -5,6 +5,7 @@
   "anio": 1969,
   "color": "#B8962E",
   "descripcion": "Nacida en 1969 como regalo diplomático y disponible para aficionados desde 1998. Se reconoce por el rabito de la perilla en muchas de sus vitolas.",
+  "historia": "Nació en 1969 y, como Cohiba, fue durante años un regalo de Estado. Se puso a la venta en 1998 con una sola vitola, Fundadores, larga y fina.\n\nHomenajea a la villa de la Santísima Trinidad, en el sur de Cuba, Patrimonio de la Humanidad.\n\nEn 2003 se amplió con Reyes, Coloniales y Robustos Extra; en 2009 llegó Robustos T; y en 2019, Esmeralda, Media Luna y Topes. Se torció mucho tiempo en El Laguito y ahora se elabora en Pinar del Río. Su sabor es medio.",
   "habanos": [
     {
       "id": "trinidad-cabildos",
@@ -12,7 +13,8 @@
       "vitola": "ilustres",
       "edicion": "limitada",
       "fortaleza": 3,
-      "vitolario": 1806
+      "vitolario": 1806,
+      "anio": 2024
     },
     {
       "id": "trinidad-casilda",
@@ -52,7 +54,8 @@
       "vitola": "canonazo-esp",
       "edicion": "casa_del_habano",
       "fortaleza": 3,
-      "vitolario": 1704
+      "vitolario": 1704,
+      "anio": 2017
     },
     {
       "id": "trinidad-media-luna",
@@ -100,7 +103,8 @@
       "vitola": "julieta-no-3",
       "edicion": "casa_del_habano",
       "fortaleza": 3,
-      "vitolario": 1817
+      "vitolario": 1817,
+      "anio": 2025
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "anejamiento",
+  "orden": 3,
+  "nombre": "Añejamiento",
+  "resumen": "Cómo cambia un habano con los años y qué significan Reserva o Edición Limitada.",
+  "secciones": [
+    {
+      "titulo": "Dos momentos distintos",
+      "texto": "El tabaco puede envejecer antes de torcerse, cuando las hojas reposan en pacas y tercios, o después, con el habano ya terminado y en su caja. Los dos procesos redondean el sabor, pero solo el segundo depende de ti."
+    },
+    {
+      "titulo": "Añejar en casa",
+      "texto": "Un habano recién hecho necesita tiempo para que sus hojas se integren. Con los años gana suavidad y matices, y pierde algo de fuerza. Bien guardado puede aguantar 15 años o más.\n\nLos puros con más cuerpo suelen agradecer más la espera; los suaves pueden quedarse apagados. Compra una caja, prueba uno cada seis meses y apunta la cata: verás cuándo está en tu punto.\n\nPara guardas largas hace falta un humidor amplio, con aire que circule entre las cajas y condiciones muy estables."
+    },
+    {
+      "titulo": "Saber la edad de una caja",
+      "texto": "Mira el sello de tinta del fondo. Desde 2000 lleva el mes abreviado y las dos últimas cifras del año: «MAR 19» es marzo de 2019. Entre 1985 y 1999 la fecha iba en clave de letras."
+    },
+    {
+      "titulo": "Reserva y Gran Reserva",
+      "texto": "En una Reserva, la tripa, el capote y la capa han reposado al menos tres años antes de torcerse. Lleva una segunda anilla negra y plateada. La primera fue la Selección Reserva de Cohiba, en 2003.\n\nEn una Gran Reserva son cinco años como mínimo y la segunda anilla es negra y dorada. La primera, en 2009, fue el Siglo VI de Cohiba. La cosecha del nombre es el año en que se recogió la hoja, no el de salida a la venta."
+    },
+    {
+      "titulo": "Edición Limitada",
+      "texto": "Existen desde 2000: unos pocos formatos al año, poco comunes en su marca. La hoja tiene al menos dos años de añejamiento y la capa, de la parte alta de la planta, es más oscura. El año figura en la segunda anilla."
+    },
+    {
+      "titulo": "Añejados",
+      "texto": "Son habanos que se guardan ya torcidos, en sus cajas y en Cuba, durante varios años antes de salir a la venta."
+    }
+  ]
+}

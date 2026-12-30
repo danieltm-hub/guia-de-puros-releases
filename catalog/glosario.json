@@ -1,0 +1,500 @@
+{
+  "terminos": [
+    {
+      "termino": "Acopio y beneficio",
+      "definicion": "Todo lo que se hace con el tabaco entre la cosecha y el almacén: selección, fermentación, despalillo y embalado."
+    },
+    {
+      "termino": "Alquitrán",
+      "definicion": "Sustancia presente en el humo del tabaco. La fermentación reduce su cantidad en la hoja."
+    },
+    {
+      "termino": "Amargor",
+      "definicion": "Sabor propio del tabaco. En su justa medida recuerda al café o al cacao; en exceso suele indicar que se fuma deprisa o que el puro es muy joven."
+    },
+    {
+      "termino": "Amarillo",
+      "definicion": "Hoja fina, con poca grasa y poco elástica, de color amarillo vivo."
+    },
+    {
+      "termino": "ANAP",
+      "definicion": "Asociación Nacional de Agricultores Pequeños de Cuba. Forma parte del Consejo Regulador."
+    },
+    {
+      "termino": "Añejado",
+      "definicion": "Tabaco que ha reposado el tiempo suficiente tras fermentar. Es también una gama de habanos guardados en caja varios años antes de venderse."
+    },
+    {
+      "termino": "Añejamiento",
+      "definicion": "Reposo prolongado de la hoja o del puro terminado. Afina el aroma y suaviza la fuerza."
+    },
+    {
+      "termino": "Anilla",
+      "definicion": "Banda de papel que identifica la marca. Se le atribuye a Gustavo Bock, hacia 1860. En España también se la llama vitola."
+    },
+    {
+      "termino": "Aporque",
+      "definicion": "Labor de arrimar tierra al pie de la planta para que eche raíces fuertes."
+    },
+    {
+      "termino": "Aroma",
+      "definicion": "Conjunto de olores del tabaco, en frío y al arder. Procede sobre todo de la hoja de seco."
+    },
+    {
+      "termino": "Bache",
+      "definicion": "Hueco o zona blanda en el puro porque la tripa quedó mal repartida."
+    },
+    {
+      "termino": "Bandeja de semillero",
+      "definicion": "Bandeja con alvéolos donde germinan las semillas antes de pasar al campo."
+    },
+    {
+      "termino": "Barajita",
+      "definicion": "Departamento de la fábrica donde se preparan las proporciones de hojas de cada ligada."
+    },
+    {
+      "termino": "Barril",
+      "definicion": "Recipiente en el que algunas hojas de tripa completan su fermentación o reposan."
+    },
+    {
+      "termino": "Bocanada",
+      "definicion": "Cantidad de humo que se toma en una calada."
+    },
+    {
+      "termino": "Bofetón",
+      "definicion": "Lámina decorada que cubre los habanos por dentro de la caja."
+    },
+    {
+      "termino": "Boîte Nature",
+      "definicion": "Caja de madera barnizada con cierre, usada para habanos redondos. Su abreviatura es BN; la versión sencilla es SBN."
+    },
+    {
+      "termino": "Bonche",
+      "definicion": "Cuerpo del puro antes de llevar la capa: la tripa envuelta en el capote."
+    },
+    {
+      "termino": "Boquilla",
+      "definicion": "Extremo por el que se enciende el habano. También se llama pie."
+    },
+    {
+      "termino": "Brotes axilares",
+      "definicion": "Yemas que nacen entre la hoja y el tallo, los «hijos» de la planta."
+    },
+    {
+      "termino": "Cabeza tumbada",
+      "definicion": "Una de las formas de rematar la cabeza del habano, menos redondeada de lo habitual."
+    },
+    {
+      "termino": "Cajón de corredera",
+      "definicion": "Caja de madera con tapa deslizante. En inglés, Slide Lid Box o SLB."
+    },
+    {
+      "termino": "Calada",
+      "definicion": "Cada aspiración de humo. Una por minuto es un ritmo cómodo."
+    },
+    {
+      "termino": "Capa",
+      "definicion": "Hoja exterior, la que se ve. Se cultiva bajo tela para que sea fina y lisa."
+    },
+    {
+      "termino": "Capote",
+      "definicion": "Hoja que sujeta la tripa y le da forma. Sale de las hojas grandes de la parte baja de la planta."
+    },
+    {
+      "termino": "Casa de tabaco",
+      "definicion": "Construcción ventilada, junto a la vega, donde se secan las hojas."
+    },
+    {
+      "termino": "Casquillo",
+      "definicion": "Cilindro de borde cortante con el que se saca el disco de capa que remata el gorro."
+    },
+    {
+      "termino": "Catador",
+      "definicion": "Persona que fuma muestras a diario en la fábrica para comprobar tiro, sabor y combustión."
+    },
+    {
+      "termino": "Cedro",
+      "definicion": "Madera de cajas, separadores y láminas que envuelven algunos habanos. Aporta un aroma suave."
+    },
+    {
+      "termino": "Cepellón",
+      "definicion": "Método de semillero en el que la planta se trasplanta con su bloque de tierra."
+    },
+    {
+      "termino": "Cepo",
+      "definicion": "Grueso del puro, en sesentaicuatroavos de pulgada: un cepo 50 mide 19,8 mm. También es la plantilla con la que se comprueba."
+    },
+    {
+      "termino": "Chaveta",
+      "definicion": "Cuchilla curva, sin mango, con la que el torcedor recorta las hojas."
+    },
+    {
+      "termino": "Claro",
+      "definicion": "Capa de color marrón claro."
+    },
+    {
+      "termino": "Clase",
+      "definicion": "Cada grupo de hojas parecidas en color, tamaño, textura y grasa."
+    },
+    {
+      "termino": "Clasificación",
+      "definicion": "Separación de las hojas según vayan a ser capa, capote o tripa, y según su calidad."
+    },
+    {
+      "termino": "Colorado",
+      "definicion": "Capa de color marrón medio, a menudo rojizo. Tiene variantes: colorado claro y colorado maduro."
+    },
+    {
+      "termino": "Combustión",
+      "definicion": "Forma de arder. Es buena cuando la brasa avanza pareja y no se apaga."
+    },
+    {
+      "termino": "Comisión Nacional de Degustación",
+      "definicion": "Grupo de expertos que evalúa las ligadas de las marcas y sus vitolas."
+    },
+    {
+      "termino": "Consejo Regulador",
+      "definicion": "Organismo que vigila las normas de la Denominación de Origen, desde la vega hasta la caja."
+    },
+    {
+      "termino": "Corojo",
+      "definicion": "Variedad cubana derivada del Criollo y pensada para dar hojas de capa. Toma el nombre de la vega El Corojo."
+    },
+    {
+      "termino": "Cortapuros",
+      "definicion": "Cualquier utensilio para abrir la cabeza del habano. En Cuba, cortaperillas."
+    },
+    {
+      "termino": "Criollo",
+      "definicion": "Variedad de semilla cubana de los años cuarenta, origen de las que se usan hoy en los habanos."
+    },
+    {
+      "termino": "Cuje",
+      "definicion": "Palo largo donde se cuelgan las hojas para secarlas."
+    },
+    {
+      "termino": "Curación",
+      "definicion": "Secado de la hoja al aire, durante unos 50 días."
+    },
+    {
+      "termino": "Denominación de Origen Protegida",
+      "definicion": "Garantía legal del origen y el método. «Habanos» es una de ellas, igual que varias zonas tabacaleras cubanas."
+    },
+    {
+      "termino": "Desbotonar",
+      "definicion": "Cortar la yema superior para que la planta dedique su fuerza a las hojas."
+    },
+    {
+      "termino": "Deshije",
+      "definicion": "Eliminar los brotes que salen junto a cada hoja."
+    },
+    {
+      "termino": "Despalillador",
+      "definicion": "Persona que retira parte de la vena central. En los despalillos casi siempre son mujeres."
+    },
+    {
+      "termino": "Despalillo",
+      "definicion": "Operación de quitar parte de la vena central, y lugar donde se hace."
+    },
+    {
+      "termino": "Edición Limitada",
+      "definicion": "Producción anual en formatos poco habituales, con hoja añejada al menos dos años y capa oscura."
+    },
+    {
+      "termino": "Edición Regional",
+      "definicion": "Habano creado para un solo país o zona. Lleva una segunda anilla roja y plateada con el nombre del mercado."
+    },
+    {
+      "termino": "Ensarte",
+      "definicion": "Coser las hojas por pares para colgarlas en el cuje."
+    },
+    {
+      "termino": "Entrecamada",
+      "definicion": "Lámina fina de cedro que separa las filas dentro de la caja."
+    },
+    {
+      "termino": "Escaparate",
+      "definicion": "Sala de la fábrica donde los habanos terminados pierden la humedad del torcido."
+    },
+    {
+      "termino": "Escogedor",
+      "definicion": "Quien separa los habanos por tonos para que cada caja sea uniforme."
+    },
+    {
+      "termino": "Escogida",
+      "definicion": "Clasificación de las hojas, y lugar donde se hace. En la fábrica, selección de los puros por color."
+    },
+    {
+      "termino": "Fermentación",
+      "definicion": "Transformación de la hoja por su propio calor y humedad. Suaviza el sabor y elimina asperezas."
+    },
+    {
+      "termino": "Figurado",
+      "definicion": "Habano con uno o los dos extremos en punta. Si son los dos, es un doble figurado."
+    },
+    {
+      "termino": "Fortaleza",
+      "definicion": "Intensidad del habano, de suave a fuerte. En la hoja, equivale al tiempo: volado 1, seco 2, ligero 3 y medio tiempo 4."
+    },
+    {
+      "termino": "Galera",
+      "definicion": "Sala de la fábrica donde trabajan los torcedores."
+    },
+    {
+      "termino": "Gavilla",
+      "definicion": "Manojo de hojas iguales atadas por la base."
+    },
+    {
+      "termino": "Goma vegetal",
+      "definicion": "Adhesivo natural, sin olor ni sabor, con el que se fija el gorro."
+    },
+    {
+      "termino": "Gorro",
+      "definicion": "Remate de hoja de capa que cierra la cabeza del puro. Es lo que se corta al fumarlo."
+    },
+    {
+      "termino": "Guillotina",
+      "definicion": "Cortapuros de una o dos hojas. En la fábrica, la herramienta que da al habano su largo exacto."
+    },
+    {
+      "termino": "Habano",
+      "definicion": "Puro hecho en Cuba, a mano y con tabaco de las zonas protegidas. No todos los puros cubanos lo son."
+    },
+    {
+      "termino": "Habanos, S.A.",
+      "definicion": "Empresa con sede en La Habana que vende las marcas de habanos en todo el mundo."
+    },
+    {
+      "termino": "Habanosommelier",
+      "definicion": "Sumiller especializado en servir y maridar habanos."
+    },
+    {
+      "termino": "Habilitaciones",
+      "definicion": "Papeles litografiados que decoran la caja."
+    },
+    {
+      "termino": "Higrómetro",
+      "definicion": "Aparato que mide la humedad del humidor."
+    },
+    {
+      "termino": "Humidor",
+      "definicion": "Caja, armario o sala que mantiene estable la humedad de los puros."
+    },
+    {
+      "termino": "Instituto de Investigaciones del Tabaco",
+      "definicion": "Centro cubano que mejora las semillas y controla las que se cultivan."
+    },
+    {
+      "termino": "La Casa del Habano",
+      "definicion": "Red de tiendas en franquicia dedicada a los habanos, con algunas vitolas exclusivas."
+    },
+    {
+      "termino": "Lector",
+      "definicion": "Quien lee en voz alta para los torcedores. Es una tradición de 1865."
+    },
+    {
+      "termino": "Ligada",
+      "definicion": "Mezcla de hojas de la tripa. Define el carácter de cada habano."
+    },
+    {
+      "termino": "Ligador",
+      "definicion": "Experto que crea y prepara las ligadas."
+    },
+    {
+      "termino": "Ligero",
+      "definicion": "Hoja de la parte alta de la planta: oscura, con fuerza y de combustión lenta. Va en el centro de la tripa."
+    },
+    {
+      "termino": "Maduro",
+      "definicion": "Capa muy oscura, de hoja gruesa y con más fermentación."
+    },
+    {
+      "termino": "Mancuerna",
+      "definicion": "Corte del tallo con un par de hojas, para secarlas juntas."
+    },
+    {
+      "termino": "Manojo",
+      "definicion": "Cuatro gavillas atadas entre sí."
+    },
+    {
+      "termino": "Mareva",
+      "definicion": "Vitola de galera de 129 mm y cepo 42, conocida como petit corona. Es una buena referencia para comparar marcas."
+    },
+    {
+      "termino": "Mazo",
+      "definicion": "Grupo de habanos atados con una cinta, sin caja decorada."
+    },
+    {
+      "termino": "Media rueda",
+      "definicion": "Mazo de 50 habanos, la unidad con la que se trabaja en la fábrica."
+    },
+    {
+      "termino": "Medio tiempo",
+      "definicion": "Las dos hojas más altas de la planta. Escasa y muy intensa; no todas las plantas la dan."
+    },
+    {
+      "termino": "Mini rodero",
+      "definicion": "Cajita donde cada torcedor deja los habanos que va terminando. También se llama cajuela."
+    },
+    {
+      "termino": "Moja",
+      "definicion": "Humedecer la hoja para que recupere la flexibilidad y no se rompa."
+    },
+    {
+      "termino": "Oscuro",
+      "definicion": "El tono de capa más intenso, casi negro."
+    },
+    {
+      "termino": "Paca",
+      "definicion": "Fardo de tela en el que reposan las hojas de tripa y capote."
+    },
+    {
+      "termino": "Parejo",
+      "definicion": "Habano de lados rectos y paralelos."
+    },
+    {
+      "termino": "Partido",
+      "definicion": "Zona tabacalera al sur de La Habana, dedicada a la hoja de capa."
+    },
+    {
+      "termino": "Perilla",
+      "definicion": "Cabeza del habano, el extremo que se corta y va a la boca."
+    },
+    {
+      "termino": "Petaca",
+      "definicion": "Estuche pequeño, normalmente de tres o cinco habanos."
+    },
+    {
+      "termino": "Pilón",
+      "definicion": "Montón de hojas apiladas para que fermenten."
+    },
+    {
+      "termino": "Pinar del Río",
+      "definicion": "Provincia del occidente de Cuba que reúne las zonas de cultivo más importantes."
+    },
+    {
+      "termino": "Piso foliar",
+      "definicion": "Cada nivel de hojas de la planta, contado desde el suelo."
+    },
+    {
+      "termino": "Remedios",
+      "definicion": "Zona del centro de Cuba, la más antigua del país. De allí sale el tabaco de José L. Piedra."
+    },
+    {
+      "termino": "Reserva",
+      "definicion": "Habano con todas sus hojas añejadas al menos tres años. En la Gran Reserva son cinco."
+    },
+    {
+      "termino": "Rezagar",
+      "definicion": "Escoger las hojas de capa una por una según su tamaño, color y textura."
+    },
+    {
+      "termino": "San Juan y Martínez",
+      "definicion": "Distrito de Vuelta Abajo famoso por la tripa y el capote. Allí está la vega Hoyo de Monterrey."
+    },
+    {
+      "termino": "San Luis",
+      "definicion": "Distrito de Vuelta Abajo conocido por sus hojas de capa."
+    },
+    {
+      "termino": "Seco",
+      "definicion": "Hoja del centro de la planta, de fuerza media. Es la que más aroma aporta."
+    },
+    {
+      "termino": "Tabaco de sol",
+      "definicion": "Cultivo al aire libre que da las hojas de tripa y capote."
+    },
+    {
+      "termino": "Tabaco mecanizado",
+      "definicion": "Puro hecho con ayuda de máquinas. No se considera habano."
+    },
+    {
+      "termino": "Tabaco negro cubano",
+      "definicion": "Tipo de tabaco autóctono de la isla, del que descienden todas las hojas de un habano."
+    },
+    {
+      "termino": "Tabacuba",
+      "definicion": "Grupo empresarial cubano que gestiona el cultivo y la industria del tabaco."
+    },
+    {
+      "termino": "Tabla",
+      "definicion": "Superficie de madera sobre la que se tuerce el habano."
+    },
+    {
+      "termino": "Tapado",
+      "definicion": "Cultivo bajo una tela que filtra el sol. Produce la hoja de capa."
+    },
+    {
+      "termino": "Tercio",
+      "definicion": "Fardo hecho con yagua en el que se añeja la capa."
+    },
+    {
+      "termino": "Tiempo",
+      "definicion": "Cada una de las categorías de fuerza de la hoja de tripa."
+    },
+    {
+      "termino": "Tiro",
+      "definicion": "Facilidad con la que pasa el humo. Ni cerrado ni demasiado suelto."
+    },
+    {
+      "termino": "Torcedor",
+      "definicion": "Persona que elabora los habanos a mano. Hay cuatro categorías; las más altas hacen los formatos difíciles."
+    },
+    {
+      "termino": "Totalmente a mano",
+      "definicion": "Indicación de que no ha intervenido ninguna máquina en el torcido."
+    },
+    {
+      "termino": "Tripa",
+      "definicion": "Interior del puro. Combina hojas de distinta fuerza y da la mayor parte del sabor."
+    },
+    {
+      "termino": "Tripa corta",
+      "definicion": "Tripa de hoja troceada. Los habanos que la llevan son más económicos y se marcan con las letras TC."
+    },
+    {
+      "termino": "Tripa larga",
+      "definicion": "Tripa de hojas enteras, de un extremo a otro del puro."
+    },
+    {
+      "termino": "Vega",
+      "definicion": "Plantación de tabaco. Las mejores tierras se clasifican como vegas de primera."
+    },
+    {
+      "termino": "Veguero",
+      "definicion": "Agricultor del tabaco."
+    },
+    {
+      "termino": "Vitola",
+      "definicion": "Formato de un habano. La de galera es el nombre que usa la fábrica y la de salida, el nombre comercial."
+    },
+    {
+      "termino": "Vitolario",
+      "definicion": "Conjunto de vitolas de una marca."
+    },
+    {
+      "termino": "Vitolfilia",
+      "definicion": "Afición a coleccionar anillas de puros."
+    },
+    {
+      "termino": "Volado",
+      "definicion": "Hoja de la parte baja de la planta, suave y de muy buena combustión."
+    },
+    {
+      "termino": "Vuelta Abajo",
+      "definicion": "Zona de Pinar del Río de donde sale casi todo el tabaco de los habanos. Es la única que da todos los tipos de hoja."
+    },
+    {
+      "termino": "Vuelta Arriba",
+      "definicion": "Zona tabacalera del oriente de Cuba. Hoy no aporta hoja a los habanos."
+    },
+    {
+      "termino": "Yagua",
+      "definicion": "Base de la hoja de la palma real, con la que se envuelven los tercios."
+    },
+    {
+      "termino": "Zafado",
+      "definicion": "Separar las hojas: al bajarlas del cuje o al sacarlas del tercio."
+    }
+  ]
+}

@@ -4,6 +4,7 @@
   "fortaleza": 3,
   "color": "#B0413E",
   "descripcion": "Marca de producción limitada y sabor medio, buscada sobre todo por sus ediciones especiales.",
+  "historia": "Es una marca discreta y asequible, con buen equilibrio entre aroma y sabor. Su fortaleza es media.\n\nSu gama fija se elabora a mano con tripa corta de Vuelta Abajo, y por eso tiene un precio contenido.\n\nMuchos aficionados la conocen por sus ediciones regionales, hechas en formatos que no están en la gama fija.",
   "habanos": [
     {
       "id": "la-flor-de-cano-elegidos",
@@ -19,7 +20,11 @@
       "vitola": "magicos-5",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1793
+      "vitolario": 1793,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "España"
+      }
     },
     {
       "id": "la-flor-de-cano-petit-coronas",
@@ -35,7 +40,11 @@
       "vitola": "robustos",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1780
+      "vitolario": 1780,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "Países Bajos"
+      }
     }
   ]
 }

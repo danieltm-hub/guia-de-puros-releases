@@ -4,6 +4,7 @@
   "fortaleza": 3,
   "color": "#A32020",
   "descripcion": "Marca histórica de sabor medio y equilibrado, muy ligada desde sus inicios al mercado británico.",
+  "historia": "Es una de las marcas más antiguas. La creó Manuel López a mediados del siglo XIX con la vista puesta en Inglaterra, donde triunfaba la revista de humor Punch.\n\nEl señor Punch, con un puro en la mano, sigue apareciendo en las cajas entre escenas de una fábrica de la época. Desde 1931 se elabora en La Corona, junto a Hoyo de Monterrey.\n\nEs equilibrada, de fortaleza media. En 2019 estrenó Short de Punch, su primer cepo 50 en la gama fija.",
   "habanos": [
     {
       "id": "punch-8-9-8",
@@ -11,7 +12,11 @@
       "vitola": "dalias",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1785
+      "vitolario": 1785,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "Asia-Pacífico"
+      }
     },
     {
       "id": "punch-coronations",
@@ -38,7 +43,11 @@
       "vitola": "duke",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1788
+      "vitolario": 1788,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "México"
+      }
     },
     {
       "id": "punch-mantua",
@@ -46,7 +55,11 @@
       "vitola": "laguito-no2",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1786
+      "vitolario": 1786,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "Italia"
+      }
     },
     {
       "id": "punch-palmas-reales-cdh",
@@ -73,7 +86,11 @@
       "vitola": "montesco",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1787
+      "vitolario": 1787,
+      "anio": 2018,
+      "atributos": {
+        "Mercado": "Alemania, Austria y Polonia"
+      }
     },
     {
       "id": "punch-princesas",
@@ -81,7 +98,8 @@
       "vitola": "edmundo",
       "edicion": "limitada",
       "fortaleza": 4,
-      "vitolario": 1819
+      "vitolario": 1819,
+      "anio": 2025
     },
     {
       "id": "punch-punch-48",
@@ -124,7 +142,10 @@
       "vitola": "paco",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1620
+      "vitolario": 1620,
+      "atributos": {
+        "Mercado": "Hong Kong"
+      }
     },
     {
       "id": "punch-super-selection-no-1",
@@ -132,7 +153,10 @@
       "vitola": "coronas-grandes",
       "edicion": "regional",
       "fortaleza": 3,
-      "vitolario": 1621
+      "vitolario": 1621,
+      "atributos": {
+        "Mercado": "Tailandia"
+      }
     },
     {
       "id": "punch-triunfos",

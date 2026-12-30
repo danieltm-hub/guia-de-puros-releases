@@ -1,0 +1,28 @@
+{
+  "id": "corte-y-encendido",
+  "orden": 1,
+  "nombre": "Elegir, cortar y encender",
+  "resumen": "Los pasos para empezar bien, del humidor a la primera calada.",
+  "secciones": [
+    {
+      "titulo": "Elegir",
+      "texto": "Mira la capa: el color debe ser parejo de un extremo a otro y tener algo de brillo. Una mancha verde o blanquecina suelta viene del cultivo o del secado y no afecta a la calidad.\n\nApriétalo con suavidad entre el pulgar y el índice, a lo largo de todo el cuerpo. Debe ceder un poco y recuperarse, sin zonas duras ni huecos.\n\nSi estás empezando, prueba una marca suave en un formato conocido, como la Mareva. Si ya tienes costumbre, elige por el tiempo que tengas: el sabor crece hacia el final y da pena dejarlo a medias."
+    },
+    {
+      "titulo": "Cortar",
+      "texto": "Corta justo por encima de la línea donde el gorro se une a la capa. En un figurado bastan unos 3 mm desde la punta. Tiene que quedar parte del gorro, porque es lo que sujeta la capa.\n\nLa guillotina, mejor de doble hoja, sirve para casi todo. Las tijeras de puros dan el mismo resultado con más pulso. El sacabocados abre un círculo limpio, pero no va bien en los figurados.\n\nEvita perforar la cabeza con un palillo o una cerilla: aprieta la tripa y estropea el tiro."
+    },
+    {
+      "titulo": "Encender",
+      "texto": "Usa una llama sin olor: mechero de gas butano, cerilla larga de madera o una tira de cedro. La gasolina, las velas y las cerillas de cera dejan su aroma en el tabaco.\n\n1. Sostén el puro inclinado sobre la llama, sin que lo toque, y gíralo hasta que el borde prenda por igual.\n2. Llévalo a la boca y aspira despacio mientras sigues girándolo, con la llama a un centímetro.\n3. Sopla con suavidad sobre la brasa. Si queda una zona oscura, repásala."
+    },
+    {
+      "titulo": "Fumar",
+      "texto": "El humo no se traga: se deja en la boca y se suelta. Una calada por minuto, más o menos, mantiene la brasa sin recalentar el tabaco.\n\nDeja que la ceniza caiga sola en el cenicero. La anilla puede quedarse puesta; si la quitas, espera a que el calor afloje el pegamento para no romper la capa.\n\nSi se apaga, retira la ceniza suelta y vuelve a encenderlo. No pasa nada."
+    },
+    {
+      "titulo": "Terminar",
+      "texto": "Lo habitual es disfrutarlo hasta unas tres cuartas partes. Después no lo aplastes: déjalo en el cenicero y se apagará solo, con mucho menos olor."
+    }
+  ]
+}

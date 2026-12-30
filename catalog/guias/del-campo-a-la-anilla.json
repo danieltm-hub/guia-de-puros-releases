@@ -1,0 +1,48 @@
+{
+  "id": "del-campo-a-la-anilla",
+  "orden": 5,
+  "nombre": "Cómo se hace un habano",
+  "resumen": "El camino de la hoja, desde la vega hasta la caja.",
+  "secciones": [
+    {
+      "titulo": "La tierra",
+      "texto": "El tabaco de los habanos sale de unas pocas zonas de Cuba protegidas como Denominación de Origen. La principal es Vuelta Abajo, en Pinar del Río, la única que da todos los tipos de hoja. Dentro de ella destacan San Juan y Martínez, por la tripa y el capote, y San Luis, por la capa.\n\nPartido, al sur de La Habana, se dedica a la capa. Remedios, en el centro de la isla, es la zona más antigua y surte a José L. Piedra."
+    },
+    {
+      "titulo": "El cultivo",
+      "texto": "Hay dos formas de cultivar. El tabaco de sol crece al aire libre y da la tripa y el capote. El tapado crece bajo una tela que filtra la luz: así salen hojas grandes, finas y lisas para la capa.\n\nEl veguero cuida cada planta a mano: arrima tierra al tallo, corta la yema de arriba para que la fuerza vaya a las hojas y elimina los brotes laterales."
+    },
+    {
+      "titulo": "La cosecha",
+      "texto": "Empieza unos 40 días después del trasplante. Se recoge a mano, de abajo arriba, dos o tres hojas cada vez y con días de descanso. Vaciar una sola planta lleva alrededor de un mes.\n\nLa altura decide el papel de la hoja. Abajo, el volado, suave y de buena combustión. En el centro, el seco, que aporta aroma. Arriba, el ligero, con más fuerza. En lo más alto, a veces, el medio tiempo, escaso y muy intenso."
+    },
+    {
+      "titulo": "El secado",
+      "texto": "Las hojas se cosen por pares, se cuelgan en cujes y pasan unos 50 días en la casa de tabaco. Pierden agua y cambian del verde al dorado. Parte de la capa se seca en cámaras controladas en unos 25 días."
+    },
+    {
+      "titulo": "La fermentación",
+      "texto": "Apiladas y con algo de humedad, las hojas se calientan solas. Ese calor reduce la acidez, el alquitrán y la nicotina, y suaviza el sabor. La capa fermenta una vez; la tripa, dos o tres, según su fuerza.\n\nEntre una y otra se clasifican y se les quita parte de la vena central. Alrededor de la mitad no llega nunca a un habano."
+    },
+    {
+      "titulo": "El reposo",
+      "texto": "La tripa y el capote se guardan en pacas y la capa en tercios, envueltos en yagua de palma real. Reposan meses o años, más tiempo cuanto más fuerte es la hoja. Por eso un habano suele mezclar varias cosechas."
+    },
+    {
+      "titulo": "La ligada",
+      "texto": "Cada marca y cada vitola tiene su receta: cuánto lleva de volado, seco y ligero. El ligador reparte las hojas y el torcedor recibe las justas para su tarea del día."
+    },
+    {
+      "titulo": "El torcido",
+      "texto": "Con una tabla, una chaveta, un cepo y goma vegetal, el torcedor pliega las hojas de tripa para que el humo pase y las envuelve con el capote. Ese cilindro, el bonche, se prensa al menos media hora en un molde.\n\nDespués lo viste con la capa, estirándola sin arrugas, y cierra la cabeza con el gorro. Una persona hace entre 60 y 150 al día, según el formato. Mientras, un lector lee en voz alta la prensa o una novela, una costumbre que viene de 1865."
+    },
+    {
+      "titulo": "El control",
+      "texto": "Se revisan el peso, el largo, el grueso y el aspecto, y se comprueba el tiro. Un grupo de catadores fuma muestras a diario. Luego los habanos descansan en el escaparate, a 16–18 °C, para perder la humedad del trabajo."
+    },
+    {
+      "titulo": "Color, anilla y caja",
+      "texto": "Los escogedores separan más de 60 tonos de capa y llenan cada caja con el mismo, del más oscuro al más claro. Después se colocan las anillas a mano, a la misma altura.\n\nLa caja se decora con sus papeles, las habilitaciones, y se cierra con el sello de garantía de la República de Cuba y el de la Denominación de Origen."
+    }
+  ]
+}

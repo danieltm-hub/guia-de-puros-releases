@@ -5,6 +5,7 @@
   "anio": 1966,
   "color": "#1A1A1A",
   "descripcion": "La marca más emblemática del Habano. Nació en 1966 para regalos oficiales y desde 1982 está a la venta. Reúne varias líneas: Clásica, 1492, Maduro 5 y Behike.",
+  "historia": "Cohiba se creó en 1966 y durante años no se vendió: era el regalo del Estado cubano a mandatarios y diplomáticos. En 1982 empezó a llegar a algunos mercados, siempre en cantidades limitadas. Su cuna es la fábrica El Laguito, en La Habana.\n\nEl nombre es la palabra con la que los taínos llamaban a los rollos de hojas que fumaban cuando Colón llegó a la isla en 1492.\n\nUsa hojas escogidas en vegas de San Juan y Martínez y de San Luis. Es la única marca en la que el seco y el ligero pasan por una fermentación adicional, clave de su aroma.\n\nSe organiza en líneas: la Clásica, desarrollada entre 1966 y 1989; la 1492, de 1992, con los Siglos; Maduro 5, de 2007, con una capa añejada cinco años; y Behike, que incorpora la escasa hoja de medio tiempo.",
   "habanos": [
     {
       "id": "cohiba-55-aniversario",
@@ -12,7 +13,8 @@
       "vitola": "victoria",
       "edicion": "limitada",
       "fortaleza": 3,
-      "vitolario": 1775
+      "vitolario": 1775,
+      "anio": 2021
     },
     {
       "id": "cohiba-ambar",
@@ -126,7 +128,8 @@
       "vitola": "robustos2",
       "edicion": "casa_del_habano",
       "fortaleza": 4,
-      "vitolario": 1462
+      "vitolario": 1462,
+      "anio": 2019
     },
     {
       "id": "cohiba-panetelas",
@@ -180,7 +183,11 @@
       "vitola": "robustos",
       "edicion": "reserva",
       "fortaleza": 4,
-      "vitolario": 1760
+      "vitolario": 1760,
+      "anio": 2018,
+      "atributos": {
+        "Cosecha": "2014"
+      }
     },
     {
       "id": "cohiba-robustos-tubo",
@@ -334,7 +341,8 @@
       "vitola": "sublime-nro-1",
       "edicion": "limitada",
       "fortaleza": 4,
-      "vitolario": 1721
+      "vitolario": 1721,
+      "anio": 2017
     }
   ]
 }

@@ -5,6 +5,7 @@
   "anio": 1996,
   "color": "#7A2E1F",
   "descripcion": "Recupera desde 1996 el doble figurado, el formato en punta por ambos extremos que fue el más popular del siglo XIX.",
+  "historia": "Cuaba apareció en 1996 para recuperar un estilo del siglo XIX: el doble figurado, con punta en los dos extremos. Se retomó en la fábrica Romeo y Julieta y exige torcedores muy experimentados.\n\nEl nombre viene de los taínos. La cuaba era un arbusto que ardía con facilidad y servía para encender el tabaco en las ceremonias; de ahí la expresión cubana «quemar como una cuaba».\n\nEmpezó con cuatro vitolas pequeñas: Divinos, Tradicionales, Generosos y Exclusivos. En 2003 llegaron las grandes, Distinguidos, Salomones y Diadema.",
   "habanos": [
     {
       "id": "cuaba-20-aniversario",
@@ -20,7 +21,11 @@
       "vitola": "tacos",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1464
+      "vitolario": 1464,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Asia-Pacífico"
+      }
     },
     {
       "id": "cuaba-britanicas-extra",

@@ -1,0 +1,32 @@
+{
+  "id": "maridajes",
+  "orden": 4,
+  "nombre": "Maridajes",
+  "resumen": "Ideas para acompañar un habano, dentro y fuera de la copa.",
+  "secciones": [
+    {
+      "titulo": "La regla básica",
+      "texto": "Busca que ninguno tape al otro. Lo más seguro es unir intensidades parecidas: habano suave con bebida ligera, habano fuerte con bebida potente.\n\nEl contraste también funciona, por ejemplo un puro con cuerpo y una copa dulce. Prueba primero cada cosa por separado y después juntas."
+    },
+    {
+      "titulo": "Con un habano suave",
+      "texto": "Café con leche o de tueste claro, té, cava o champán, vino blanco con algo de crianza, ron blanco en un cóctel poco dulce."
+    },
+    {
+      "titulo": "Con un habano medio",
+      "texto": "Café solo, ron añejo, brandy, whisky de malta sin turba, jerez amontillado, cerveza tostada."
+    },
+    {
+      "titulo": "Con un habano fuerte",
+      "texto": "Ron muy añejo, coñac o armañac, whisky con turba, oporto, chocolate con mucho cacao."
+    },
+    {
+      "titulo": "Sin alcohol",
+      "texto": "Agua fresca entre calada y calada para limpiar la boca. El café y el chocolate negro son los compañeros más fáciles; un té ahumado o un refresco de jengibre también dan juego."
+    },
+    {
+      "titulo": "En la mesa",
+      "texto": "El habano llega mejor tras la comida. Una cena abundante pide más fortaleza; una ligera, menos. Quesos curados, jamón ibérico y frutos secos acompañan bien. Los platos muy picantes o avinagrados tapan los matices.\n\nApunta en las observaciones de la cata con qué lo acompañaste: es la forma más rápida de descubrir tus combinaciones."
+    }
+  ]
+}

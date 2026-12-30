@@ -5,6 +5,7 @@
   "anio": 1845,
   "color": "#B01E28",
   "descripcion": "Fundada en 1845 por Jaime Partagás. Sabor intenso, terroso y con cuerpo; la Serie D es su línea más conocida.",
+  "historia": "Jaime Partagás abrió su fábrica en 1845. El edificio de la calle Industria, detrás del Capitolio, es uno de los más conocidos de La Habana, aunque la producción se trasladó después a otra sede.\n\nEs sinónimo de sabor intenso, terroso y con mucho carácter.\n\nTiene un vitolario muy variado. Destacan las Series, con la D No. 4 a la cabeza, además del Lusitanias, el 8-9-8 y la pirámide P No. 2, de 2005. Su primera Gran Reserva fue el Lusitanias de la cosecha 2007, presentado en 2013.",
   "habanos": [
     {
       "id": "partagas-8-9-8",
@@ -44,7 +45,8 @@
       "vitola": "digno",
       "edicion": "limitada",
       "fortaleza": 5,
-      "vitolario": 1814
+      "vitolario": 1814,
+      "anio": 2025
     },
     {
       "id": "partagas-coleccion-serie-e-no-1",
@@ -82,7 +84,8 @@
       "vitola": "culebras",
       "edicion": "casa_del_habano",
       "fortaleza": 5,
-      "vitolario": 366
+      "vitolario": 366,
+      "anio": 2007
     },
     {
       "id": "partagas-habaneros",
@@ -98,7 +101,8 @@
       "vitola": "hermosos-no2",
       "edicion": "limitada",
       "fortaleza": 5,
-      "vitolario": 1582
+      "vitolario": 1582,
+      "anio": 2020
     },
     {
       "id": "partagas-lusitanias",
@@ -184,7 +188,8 @@
       "vitola": "salomon",
       "edicion": "casa_del_habano",
       "fortaleza": 5,
-      "vitolario": 618
+      "vitolario": 618,
+      "anio": 2008
     },
     {
       "id": "partagas-seleccion-privada",
@@ -270,7 +275,11 @@
       "vitola": "duke",
       "edicion": "gran_reserva",
       "fortaleza": 5,
-      "vitolario": 1605
+      "vitolario": 1605,
+      "anio": 2021,
+      "atributos": {
+        "Cosecha": "2015"
+      }
     },
     {
       "id": "partagas-serie-p-no-2",

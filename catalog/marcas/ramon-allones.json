@@ -5,6 +5,7 @@
   "anio": 1837,
   "color": "#8B1E2D",
   "descripcion": "Fundada en 1837 por el gallego Ramón Allones. Fuerte y con mucho sabor.",
+  "historia": "Ramón Allones, gallego emigrado a Cuba, fundó la marca en 1837. Es una de las más antiguas que siguen vivas.\n\nSe le reconoce como el primero que decoró las cajas con litografías de su marca, costumbre que después siguieron todas las demás.\n\nEs fuerte, intensa y compleja. Los Gigantes y los Specially Selected son sus vitolas más célebres, y aparece a menudo en ediciones regionales.",
   "habanos": [
     {
       "id": "ramon-allones-40-carat",
@@ -12,7 +13,11 @@
       "vitola": "109",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1643
+      "vitolario": 1643,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Países Bajos"
+      }
     },
     {
       "id": "ramon-allones-absolutos",
@@ -20,7 +25,8 @@
       "vitola": "nuevos",
       "edicion": "limitada",
       "fortaleza": 5,
-      "vitolario": 1805
+      "vitolario": 1805,
+      "anio": 2024
     },
     {
       "id": "ramon-allones-allones-no-2",
@@ -28,7 +34,8 @@
       "vitola": "campanas",
       "edicion": "limitada",
       "fortaleza": 5,
-      "vitolario": 1645
+      "vitolario": 1645,
+      "anio": 2019
     },
     {
       "id": "ramon-allones-allones-no-3",
@@ -52,7 +59,8 @@
       "vitola": "coronas-gordas",
       "edicion": "casa_del_habano",
       "fortaleza": 5,
-      "vitolario": 1647
+      "vitolario": 1647,
+      "anio": 2010
     },
     {
       "id": "ramon-allones-club-allones",
@@ -85,7 +93,11 @@
       "vitola": "dobles",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1649
+      "vitolario": 1649,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Países nórdicos y bálticos"
+      }
     },
     {
       "id": "ramon-allones-noellas",
@@ -93,7 +105,11 @@
       "vitola": "eminentes",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1650
+      "vitolario": 1650,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Italia"
+      }
     },
     {
       "id": "ramon-allones-nuevo-mundo",
@@ -101,7 +117,11 @@
       "vitola": "geniales",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1651
+      "vitolario": 1651,
+      "anio": 2017,
+      "atributos": {
+        "Mercado": "Costa Rica"
+      }
     },
     {
       "id": "ramon-allones-perfecto",
@@ -109,7 +129,11 @@
       "vitola": "tacos",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1652
+      "vitolario": 1652,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "México"
+      }
     },
     {
       "id": "ramon-allones-phoenicio-40",
@@ -117,7 +141,11 @@
       "vitola": "sublimes",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1653
+      "vitolario": 1653,
+      "anio": 2019,
+      "atributos": {
+        "Mercado": "Líbano"
+      }
     },
     {
       "id": "ramon-allones-private-stock-230",
@@ -125,7 +153,11 @@
       "vitola": "partagas-16",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1789
+      "vitolario": 1789,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Reino Unido"
+      }
     },
     {
       "id": "ramon-allones-short-perfectos",
@@ -134,7 +166,10 @@
       "edicion": "regional",
       "fortaleza": 5,
       "vitolario": 837,
-      "anio": 2014
+      "anio": 2014,
+      "atributos": {
+        "Mercado": "Italia"
+      }
     },
     {
       "id": "ramon-allones-silver-jubilee",
@@ -142,7 +177,11 @@
       "vitola": "montesco",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1657
+      "vitolario": 1657,
+      "anio": 2017,
+      "atributos": {
+        "Mercado": "Asia-Pacífico"
+      }
     },
     {
       "id": "ramon-allones-small-club-coronas",
@@ -158,7 +197,10 @@
       "vitola": "geniales",
       "edicion": "regional",
       "fortaleza": 5,
-      "vitolario": 1658
+      "vitolario": 1658,
+      "atributos": {
+        "Mercado": "Alemania"
+      }
     }
   ]
 }

@@ -54,14 +54,18 @@
       "forma": "figurado",
       "nombre": "Campanas",
       "cepo": 52,
-      "largo": 140
+      "largo": 140,
+      "popular": "Belicoso",
+      "descripcion": "Figurado de punta corta. El cuerpo es grueso y la cabeza, afilada: según dónde cortes, el tiro será más abierto o más cerrado."
     },
     {
       "id": "canonazo",
       "forma": "parejo",
       "nombre": "Cañonazo",
       "cepo": 52,
-      "largo": 150
+      "largo": 150,
+      "popular": "Siglo VI",
+      "descripcion": "Grueso y largo a la vez, con combustión muy regular. Es el formato del Cohiba Siglo VI, del que toma su nombre popular."
     },
     {
       "id": "canonazo-esp",
@@ -124,7 +128,9 @@
       "forma": "parejo",
       "nombre": "Cervantes",
       "cepo": 42,
-      "largo": 165
+      "largo": 165,
+      "popular": "Lonsdale",
+      "descripcion": "Largo y con cepo de corona. Un formato clásico, elegante, que hoy se ve poco."
     },
     {
       "id": "club-allones",
@@ -159,14 +165,18 @@
       "forma": "parejo",
       "nombre": "Coronas",
       "cepo": 42,
-      "largo": 142
+      "largo": 142,
+      "popular": "Corona",
+      "descripcion": "Una Mareva algo más larga. Mantiene el equilibrio y alarga la fumada unos minutos."
     },
     {
       "id": "coronas-gordas",
       "forma": "parejo",
       "nombre": "Coronas Gordas",
       "cepo": 46,
-      "largo": 143
+      "largo": 143,
+      "popular": "Corona Gorda",
+      "descripcion": "Entre la corona y los cepos gruesos: aporta más cuerpo sin perder la forma esbelta."
     },
     {
       "id": "coronas-grandes",
@@ -306,7 +316,9 @@
       "forma": "parejo",
       "nombre": "Edmundo",
       "cepo": 52,
-      "largo": 135
+      "largo": 135,
+      "popular": "Edmundo",
+      "descripcion": "Un paso más que el Robusto, en largo y en cepo. Queda a medio camino del Cañonazo."
     },
     {
       "id": "edmundo-grueso",
@@ -348,7 +360,9 @@
       "forma": "doble_figurado",
       "nombre": "Exquisitos",
       "cepo": 46,
-      "largo": 145
+      "largo": 145,
+      "popular": "Doble figurado",
+      "descripcion": "Acaba en punta por los dos extremos, una forma muy popular en el siglo XIX. El sabor cambia cuando la brasa alcanza la parte ancha."
     },
     {
       "id": "favoritos",
@@ -516,7 +530,9 @@
       "forma": "parejo",
       "nombre": "Julieta No. 2",
       "cepo": 47,
-      "largo": 178
+      "largo": 178,
+      "popular": "Churchill",
+      "descripcion": "Largo y de cepo medio, para una sobremesa sin prisa. Debe su nombre popular al político británico, que lo fumaba a menudo."
     },
     {
       "id": "julieta-no6",
@@ -558,7 +574,9 @@
       "forma": "parejo",
       "nombre": "Laguito No. 1",
       "cepo": 38,
-      "largo": 192
+      "largo": 192,
+      "popular": "Lancero",
+      "descripcion": "Fino y muy largo, con la cabeza rematada en un pequeño rabito. Nació en la fábrica El Laguito, la casa de Cohiba."
     },
     {
       "id": "laguito-no2",
@@ -572,7 +590,9 @@
       "forma": "parejo",
       "nombre": "Laguito No. 3",
       "cepo": 26,
-      "largo": 115
+      "largo": 115,
+      "popular": "Panetela",
+      "descripcion": "El más fino del catálogo. Dura lo que un café y deja poco margen: fúmalo despacio para que no se caliente."
     },
     {
       "id": "laguito-no4",
@@ -684,7 +704,9 @@
       "forma": "parejo",
       "nombre": "Marevas",
       "cepo": 42,
-      "largo": 129
+      "largo": 129,
+      "popular": "Petit Corona",
+      "descripcion": "La medida de referencia. Con su cepo 42 entran todas las hojas de la ligada en un tamaño manejable, así que es buen punto de partida para comparar marcas."
     },
     {
       "id": "marinas",
@@ -789,7 +811,9 @@
       "forma": "parejo",
       "nombre": "Perlas",
       "cepo": 40,
-      "largo": 102
+      "largo": 102,
+      "popular": "Tres Petit Corona",
+      "descripcion": "Un habano corto de verdad, con cepo suficiente para que el sabor llegue entero. Encaja bien en una pausa."
     },
     {
       "id": "petit-belicosos",
@@ -831,7 +855,9 @@
       "forma": "parejo",
       "nombre": "Petit Edmundo",
       "cepo": 52,
-      "largo": 110
+      "largo": 110,
+      "popular": "Petit Edmundo",
+      "descripcion": "Corto y grueso. Da mucho sabor en menos de media hora."
     },
     {
       "id": "petit-no-2",
@@ -866,7 +892,9 @@
       "forma": "figurado",
       "nombre": "Pirámides",
       "cepo": 52,
-      "largo": 156
+      "largo": 156,
+      "popular": "Torpedo",
+      "descripcion": "El figurado más conocido. Se estrecha hacia la cabeza y concentra el humo en la boca."
     },
     {
       "id": "placeras",
@@ -894,7 +922,9 @@
       "forma": "parejo",
       "nombre": "Prominentes",
       "cepo": 49,
-      "largo": 194
+      "largo": 194,
+      "popular": "Doble Corona",
+      "descripcion": "De los más grandes que se fabrican de forma habitual. Empieza suave y va ganando fuerza: reserva más de una hora."
     },
     {
       "id": "radiantes",
@@ -915,7 +945,9 @@
       "forma": "parejo",
       "nombre": "Robustos",
       "cepo": 50,
-      "largo": 124
+      "largo": 124,
+      "popular": "Robusto",
+      "descripcion": "El grueso más extendido: corto, con buen tiro y sabor pleno desde el principio."
     },
     {
       "id": "robustos2",
@@ -943,7 +975,9 @@
       "forma": "doble_figurado",
       "nombre": "Salomón",
       "cepo": 57,
-      "largo": 184
+      "largo": 184,
+      "popular": "Salomón",
+      "descripcion": "El doble figurado grande, con la panza cerca del pie. Exige oficio al torcedor y tiempo al fumador."
     },
     {
       "id": "secretos",

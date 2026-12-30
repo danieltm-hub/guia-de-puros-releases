@@ -5,6 +5,7 @@
   "anio": 1935,
   "color": "#5A3A22",
   "descripcion": "Creada en 1935 y bautizada por El conde de Montecristo. Es la referencia del sabor clásico del Habano, de medio a fuerte.",
+  "historia": "Nació en 1935 en la fábrica H. Upmann. El lector leía a los torcedores El conde de Montecristo, de Alejandro Dumas, y gustó tanto que dio nombre a la marca.\n\nEmpezó con cinco vitolas numeradas del 1 al 5. El No. 4 se convirtió en el habano más vendido del mundo y el No. 2, una pirámide, en un clásico.\n\nPara mucha gente es la vara con la que se miden los demás: medio a fuerte, aromático y muy reconocible.\n\nLa gama creció con Edmundo, en 2004; con Open, en 2009, más ligera y pensada para el aire libre; y con la Línea 1935, en 2017, la más intensa. Su primera Gran Reserva, de la cosecha 2005, fue el No. 2.",
   "habanos": [
     {
       "id": "montecristo-almirante",
@@ -28,7 +29,8 @@
       "vitola": "julieta-no2",
       "edicion": "anejados",
       "fortaleza": 4,
-      "vitolario": 816
+      "vitolario": 816,
+      "anio": 2015
     },
     {
       "id": "montecristo-double-edmundo",
@@ -339,7 +341,8 @@
       "vitola": "montesco",
       "edicion": "limitada",
       "fortaleza": 4,
-      "vitolario": 1576
+      "vitolario": 1576,
+      "anio": 2019
     },
     {
       "id": "montecristo-wide-edmundo",

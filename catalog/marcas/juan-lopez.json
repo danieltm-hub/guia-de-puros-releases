@@ -4,6 +4,7 @@
   "fortaleza": 4,
   "color": "#8C2F39",
   "descripcion": "Marca pequeña creada en la década de 1870, con un vitolario corto y un sabor de medio a fuerte.",
+  "historia": "La fundó en la década de 1870 un español llamado Juan López. Siempre ha sido una marca pequeña, conocida por un grupo reducido de aficionados muy fieles.\n\nSu gama se apoya en dos vitolas, Selección No. 1 y Selección No. 2, de sabor medio a fuerte.\n\nPara celebrar sus 150 años se presentó en 2021 la Selección Especial, destinada a La Casa del Habano.",
   "habanos": [
     {
       "id": "juan-lopez-adon",
@@ -11,7 +12,11 @@
       "vitola": "montesco",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1533
+      "vitolario": 1533,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Líbano"
+      }
     },
     {
       "id": "juan-lopez-dragones",
@@ -19,7 +24,11 @@
       "vitola": "magicos-5",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1779
+      "vitolario": 1779,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Bélgica y Luxemburgo"
+      }
     },
     {
       "id": "juan-lopez-gran-patagon",
@@ -27,7 +36,11 @@
       "vitola": "edmundo",
       "edicion": "regional",
       "fortaleza": 4,
-      "vitolario": 1535
+      "vitolario": 1535,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Cono Sur"
+      }
     },
     {
       "id": "juan-lopez-seleccion-especial",
@@ -35,7 +48,8 @@
       "vitola": "fortunas",
       "edicion": "casa_del_habano",
       "fortaleza": 4,
-      "vitolario": 1729
+      "vitolario": 1729,
+      "anio": 2021
     },
     {
       "id": "juan-lopez-seleccion-no-1",

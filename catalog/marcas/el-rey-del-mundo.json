@@ -5,6 +5,7 @@
   "anio": 1882,
   "color": "#9B1C2E",
   "descripcion": "Marca histórica de sabor suave a medio, buena opción para empezar o para fumar de día.",
+  "historia": "Se lanzó en 1882 de la mano de Antonio Allones, que ya llevaba unos 30 años haciendo puros en La Habana. Quería una marca cara y de primera, y el nombre no dejaba dudas.\n\nContra lo que sugiere ese nombre, su sabor es suave a medio, delicado y aromático. Funciona bien por la mañana o para quien está empezando.\n\nHoy aparece con frecuencia en las ediciones regionales de mercados muy distintos.",
   "habanos": [
     {
       "id": "el-rey-del-mundo-choix-supreme",
@@ -28,7 +29,11 @@
       "vitola": "genios",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1475
+      "vitolario": 1475,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Balcanes"
+      }
     },
     {
       "id": "el-rey-del-mundo-imperio",
@@ -45,7 +50,10 @@
       "edicion": "regional",
       "fortaleza": 2,
       "vitolario": 1477,
-      "anio": 2017
+      "anio": 2017,
+      "atributos": {
+        "Mercado": "Los Andes"
+      }
     },
     {
       "id": "el-rey-del-mundo-l-epoque",
@@ -53,7 +61,11 @@
       "vitola": "sublimes",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1478
+      "vitolario": 1478,
+      "anio": 2020,
+      "atributos": {
+        "Mercado": "Francia"
+      }
     },
     {
       "id": "el-rey-del-mundo-serie-b-no-2",
@@ -61,7 +73,10 @@
       "vitola": "edmundo",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1479
+      "vitolario": 1479,
+      "atributos": {
+        "Mercado": "Brasil"
+      }
     },
     {
       "id": "el-rey-del-mundo-tainos",
@@ -69,7 +84,10 @@
       "vitola": "julieta-no2",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 260
+      "vitolario": 260,
+      "atributos": {
+        "Mercado": "Taiwán"
+      }
     },
     {
       "id": "el-rey-del-mundo-templarios",
@@ -77,7 +95,11 @@
       "vitola": "magnum-54",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1778
+      "vitolario": 1778,
+      "anio": 2021,
+      "atributos": {
+        "Mercado": "Portugal"
+      }
     },
     {
       "id": "el-rey-del-mundo-w-i-h-20-years",
@@ -85,7 +107,11 @@
       "vitola": "geniales",
       "edicion": "regional",
       "fortaleza": 2,
-      "vitolario": 1482
+      "vitolario": 1482,
+      "anio": 2017,
+      "atributos": {
+        "Mercado": "Líbano"
+      }
     }
   ]
 }
